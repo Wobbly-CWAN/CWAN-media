@@ -1,4 +1,15 @@
 {
-  "mods": {},
+  "mods": {
+    "PlayableAreaExpansion": {
+      "icon": "PlayableAreaExpansion/icon-6ed6234c5d52.png",
+      "screenshots": [
+        "PlayableAreaExpansion/f94955211f05.jpg",
+        "PlayableAreaExpansion/b023f1f1f06c.jpg",
+        "PlayableAreaExpansion/ba3fd817b6c2.jpg",
+        "PlayableAreaExpansion/8150830f2926.jpg",
+        "PlayableAreaExpansion/ca0e1611d12f.jpg"
+      ]
+    }
+  },
   "spec": 1
 }
