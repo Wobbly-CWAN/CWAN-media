@@ -1,5 +1,14 @@
 {
   "mods": {
+    "MultipleHouses": {
+      "icon": "MultipleHouses/icon-895f8c37b64d.png",
+      "screenshots": [
+        "MultipleHouses/fea777641a72.jpg",
+        "MultipleHouses/73b91225a08e.jpg",
+        "MultipleHouses/b228139ccb90.jpg",
+        "MultipleHouses/347e0af734f9.jpg"
+      ]
+    },
     "PlayableAreaExpansion": {
       "icon": "PlayableAreaExpansion/icon-6ed6234c5d52.png",
       "screenshots": [
