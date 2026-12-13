@@ -1,5 +1,15 @@
 {
   "mods": {
+    "CheatsMenu": {
+      "icon": "CheatsMenu/icon-32ab6c92264c.png",
+      "screenshots": [
+        "CheatsMenu/c15c2c4d727f.jpg",
+        "CheatsMenu/a9bd187f41ca.jpg",
+        "CheatsMenu/d830960637e0.jpg",
+        "CheatsMenu/186399e3fcba.jpg",
+        "CheatsMenu/9ad01b14a4cc.jpg"
+      ]
+    },
     "MultipleHouses": {
       "icon": "MultipleHouses/icon-895f8c37b64d.png",
       "screenshots": [
