@@ -56,6 +56,16 @@
         "PlayableAreaExpansion/8150830f2926.jpg",
         "PlayableAreaExpansion/ca0e1611d12f.jpg"
       ]
+    },
+    "VehicleHandling": {
+      "icon": "VehicleHandling/icon-4530df797511.png",
+      "screenshots": [
+        "VehicleHandling/b40702c9ad21.jpg",
+        "VehicleHandling/c48ec59cc372.jpg",
+        "VehicleHandling/103834b474d2.jpg",
+        "VehicleHandling/3571afba8f4c.jpg",
+        "VehicleHandling/e6b4ec2bbe70.jpg"
+      ]
     }
   },
   "spec": 1
