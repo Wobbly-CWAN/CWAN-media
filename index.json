@@ -1,5 +1,8 @@
 {
   "mods": {
+    "BuildMode": {
+      "icon": "BuildMode/icon-eef557632d63.png"
+    },
     "CheatsMenu": {
       "icon": "CheatsMenu/icon-32ab6c92264c.png",
       "screenshots": [
@@ -57,6 +60,9 @@
         "HelicopterDoors/5e9617c5c3d7.jpg",
         "HelicopterDoors/783495d71959.jpg"
       ]
+    },
+    "MapOverlay": {
+      "icon": "MapOverlay/icon-b68a41bca8ed.png"
     },
     "MultipleHouses": {
       "icon": "MultipleHouses/icon-895f8c37b64d.png",
