@@ -3,6 +3,9 @@
     "BuildMode": {
       "icon": "BuildMode/icon-eef557632d63.png"
     },
+    "BuildMode-IL2CPP": {
+      "icon": "BuildMode-IL2CPP/icon-eef557632d63.png"
+    },
     "CheatsMenu": {
       "icon": "CheatsMenu/icon-32ab6c92264c.png",
       "screenshots": [
@@ -63,6 +66,9 @@
     },
     "MapOverlay": {
       "icon": "MapOverlay/icon-b68a41bca8ed.png"
+    },
+    "MapOverlay-IL2CPP": {
+      "icon": "MapOverlay-IL2CPP/icon-b68a41bca8ed.png"
     },
     "MultipleHouses": {
       "icon": "MultipleHouses/icon-895f8c37b64d.png",
