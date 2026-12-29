@@ -67,6 +67,9 @@
     "LostAndFound": {
       "icon": "LostAndFound/icon-7069c0f0e021.png"
     },
+    "LostAndFound-IL2CPP": {
+      "icon": "LostAndFound-IL2CPP/icon-7069c0f0e021.png"
+    },
     "MapOverlay": {
       "icon": "MapOverlay/icon-b68a41bca8ed.png"
     },
