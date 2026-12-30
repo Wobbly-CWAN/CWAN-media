@@ -1,12 +1,54 @@
 {
   "mods": {
     "BuildMode": {
+      "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.7.0 and Map Overlay 0.2.0.\n\u2022 Point at a button to see what it's connected to. Link in its Change window connects it to more doors and lamps, or takes one off.\n\u2022 Copy what you point at with the middle mouse button or R (RB). The copy is turned as the original.\n\u2022 Z (LB) with empty hands gives you the last thing you had in your hand again.\n\u2022 Ctrl + wheel (D-pad up, down) lifts or lowers a wall, window, doorway, fence, stairs, steps or ramp that is in its place, 10 cm at a time.\n\u2022 A part goes to the first place you look through, a near miss counting, and no longer to one far behind it. The wheel goes on to the places behind.\n\u2022 Steps and ramps go anywhere, and snap to a house's entrance.\n\u2022 One roof in the Build window.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 You only see a spawn point while building.\n\u2022 Fine tuning: Q and E move a thing down and up (they did nothing on a keyboard) and turn it in rotation. The wheel turns one degree a notch, and a tenth with Shift.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.",
+          "version": "0.2.0"
+        },
+        {
+          "text": "First release of Build Mode. Needs ModdingToolkit 0.7.0 and Map Overlay 0.1.0. Game 1.2.\n\u2022 Fly around the island and build with walls, floors and roofs.\n\u2022 Add things from a window with pictures: furniture, lamps, doors, gates, decoration, vehicles and more.\n\u2022 Move, turn, colour and delete things, also much of what was already there.\n\u2022 Buttons and levers that open doors and switch lamps.\n\u2022 Undo and redo, and a list of your changes.\n\u2022 Keyboard and mouse, or gamepad.\nKnown limits: early version; your own local games only; slow on weak PCs; not tried yet with a real gamepad; a free-standing wall can't be swapped for a window.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "BuildMode/icon-eef557632d63.png"
     },
     "BuildMode-IL2CPP": {
+      "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.7.0 and Map Overlay 0.2.0.\n\u2022 Point at a button to see what it's connected to. Link in its Change window connects it to more doors and lamps, or takes one off.\n\u2022 Copy what you point at with the middle mouse button or R (RB). The copy is turned as the original.\n\u2022 Z (LB) with empty hands gives you the last thing you had in your hand again.\n\u2022 Ctrl + wheel (D-pad up, down) lifts or lowers a wall, window, doorway, fence, stairs, steps or ramp that is in its place, 10 cm at a time.\n\u2022 A part goes to the first place you look through, a near miss counting, and no longer to one far behind it. The wheel goes on to the places behind.\n\u2022 Steps and ramps go anywhere, and snap to a house's entrance.\n\u2022 One roof in the Build window.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 You only see a spawn point while building.\n\u2022 Fine tuning: Q and E move a thing down and up (they did nothing on a keyboard) and turn it in rotation. The wheel turns one degree a notch, and a tenth with Shift.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.",
+          "version": "0.2.0"
+        },
+        {
+          "text": "First release of Build Mode. Needs ModdingToolkit 0.7.0 and Map Overlay 0.1.0. Game 1.2.\n\u2022 Fly around the island and build with walls, floors and roofs.\n\u2022 Add things from a window with pictures: furniture, lamps, doors, gates, decoration, vehicles and more.\n\u2022 Move, turn, colour and delete things, also much of what was already there.\n\u2022 Buttons and levers that open doors and switch lamps.\n\u2022 Undo and redo, and a list of your changes.\n\u2022 Keyboard and mouse, or gamepad.\nKnown limits: early version; your own local games only; slow on weak PCs; not tried yet with a real gamepad; a free-standing wall can't be swapped for a window.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "BuildMode-IL2CPP/icon-eef557632d63.png"
     },
     "CheatsMenu": {
+      "changes": [
+        {
+          "text": "\u2022 Fixed: big things (boats, trucks, ships) no longer spawn on top of you or inside a slope. They now appear in the nearest spot with enough room, ahead of you when possible, just above the ground or the water. If there's no room nearby, a message says so and they appear where the game puts them. On the host's PC only, so players who join get it too. Not on Game Pass yet.",
+          "version": "0.6.1"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.9.\n\u2022 \"Cheats on in this world\" is now the toolkit's cheats switch: cheats on and cheats off in the console do the same. Worlds where it was on stay on.\n\u2022 The money command is now the toolkit's: money 500 sets your money, money +500 adds, money -500 takes away. Allow changing money (before: Allow adding money) and Infinite money are its rules: with the first off, money can't be changed; with Infinite money on, it can't go down.\n\u2022 Add money on a joined world needs ModdingToolkit 0.4.9 on the host too (with an older host toolkit the button is hidden and money says the host's toolkit is too old). It now switches achievements off for good in your own world (backed up first), like unlocking shop items and free purchases; the Add money page says so first.\n\u2022 With Cheats Menu 0.5.1 on another PC, that PC keeps its old money command, which adds.\n\u2022 On the host, the sandbox requests (spawn, noclip, speed, jump, clear) are now checked through the toolkit's RPC guard (ModRpc) instead of patches on the game's handlers; they work the same.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet. There, changing the weather and the vehicle spawn protection are off for now: the game's calls for them take optional numbers that the IL2CPP bridge can't pass yet.",
+          "version": "0.6.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.7.\n\u2022 The Cheats entry in the Tab menu has a wizard hat icon.\n\u2022 The Cheats page and its sub-pages have icons on their rows, the game's own map icons: a map marker for teleport, the rocket for the trip to Space, the bank (the ATM in Space) for money, keys for unlocking, a present for spawning, a parachute for noclip, the race flag for speed, jelly for jump, a bin bag for clearing, and the minimap clock's moon and weather pictures for the time and the weather.\n\u2022 Messages show only in the feed at the left, not again at the top of the Cheats page, so the page stays tidy.\n\u2022 The unlock confirm page reads as two short paragraphs instead of four broken lines.",
+          "version": "0.5.1"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.5.\n\u2022 Messages (\"Teleported.\", \"Teleporting isn't allowed in this world.\", \"Added 10,000.\") now show on screen, in the feed at the left above the minimap, in the view of the player who asked (split-screen too). The line at the top of the Cheats page stays for 15 s, for when the menu is open.\n\u2022 Travelling to Space and back now goes through the toolkit's own trip. It won't start while another player's vote prompt is open, since that would count as a No for them. When it can't start, the message says why: quit your job first, someone isn't in the world yet, or a prompt is open.\n\u2022 The messages between machines are unchanged, so a host or player still on Cheats Menu 0.4.0 works with 0.5.0 as before.",
+          "version": "0.5.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.4.\n\u2022 New world settings, under \"For everyone\" (off until you turn them on):\n   \u2022 Museum artifacts on the map: every player sees where the museum artifacts this world hasn't found yet can be had, on their own map and minimap. Dig spots and loose items, the caves, the lab and the temple at their entrance, the four sewer grates, the fishing waters for the sea artifacts, and one icon on each of the three treasure map vendors. The text under an icon names the collection and gives a hint (\"Inside the cave\", \"Wizard potion: Sleep\", \"Treasure maps: 5 left\"). An icon goes when that artifact is found; a place with several artifacts shrinks its list. Rare random drops (vases, fences, mine ore) aren't marked. On the island and in Space, where the artifacts inside buildings are marked at the way in (the black hole, the cargo bay lift, the mining lift) or at their spot.\n   \u2022 Uncaught fish on the map: the island's fishing waters that still hold a fish this world hasn't caught get an icon, \"Uncaught fish: N\". Tapping it lists the species, rare first. Junk and the museum's sea artifacts aren't counted. Nothing in Space, where the game keeps no fish record. The fish list comes from the game, so it follows its own fishing book.\n\u2022 New console commands artifacts and fish (like presents) say how many icons a world shows.\n\u2026",
+          "version": "0.4.0"
+        }
+      ],
       "icon": "CheatsMenu/icon-32ab6c92264c.png",
       "screenshots": [
         "CheatsMenu/c15c2c4d727f.jpg",
@@ -17,6 +59,28 @@
       ]
     },
     "CheatsMenu-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Fixed: big things (boats, trucks, ships) no longer spawn on top of you or inside a slope. They now appear in the nearest spot with enough room, ahead of you when possible, just above the ground or the water. If there's no room nearby, a message says so and they appear where the game puts them. On the host's PC only, so players who join get it too. Not on Game Pass yet.",
+          "version": "0.6.1"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.9.\n\u2022 \"Cheats on in this world\" is now the toolkit's cheats switch: cheats on and cheats off in the console do the same. Worlds where it was on stay on.\n\u2022 The money command is now the toolkit's: money 500 sets your money, money +500 adds, money -500 takes away. Allow changing money (before: Allow adding money) and Infinite money are its rules: with the first off, money can't be changed; with Infinite money on, it can't go down.\n\u2022 Add money on a joined world needs ModdingToolkit 0.4.9 on the host too (with an older host toolkit the button is hidden and money says the host's toolkit is too old). It now switches achievements off for good in your own world (backed up first), like unlocking shop items and free purchases; the Add money page says so first.\n\u2022 With Cheats Menu 0.5.1 on another PC, that PC keeps its old money command, which adds.\n\u2022 On the host, the sandbox requests (spawn, noclip, speed, jump, clear) are now checked through the toolkit's RPC guard (ModRpc) instead of patches on the game's handlers; they work the same.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet. There, changing the weather and the vehicle spawn protection are off for now: the game's calls for them take optional numbers that the IL2CPP bridge can't pass yet.",
+          "version": "0.6.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.7.\n\u2022 The Cheats entry in the Tab menu has a wizard hat icon.\n\u2022 The Cheats page and its sub-pages have icons on their rows, the game's own map icons: a map marker for teleport, the rocket for the trip to Space, the bank (the ATM in Space) for money, keys for unlocking, a present for spawning, a parachute for noclip, the race flag for speed, jelly for jump, a bin bag for clearing, and the minimap clock's moon and weather pictures for the time and the weather.\n\u2022 Messages show only in the feed at the left, not again at the top of the Cheats page, so the page stays tidy.\n\u2022 The unlock confirm page reads as two short paragraphs instead of four broken lines.",
+          "version": "0.5.1"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.5.\n\u2022 Messages (\"Teleported.\", \"Teleporting isn't allowed in this world.\", \"Added 10,000.\") now show on screen, in the feed at the left above the minimap, in the view of the player who asked (split-screen too). The line at the top of the Cheats page stays for 15 s, for when the menu is open.\n\u2022 Travelling to Space and back now goes through the toolkit's own trip. It won't start while another player's vote prompt is open, since that would count as a No for them. When it can't start, the message says why: quit your job first, someone isn't in the world yet, or a prompt is open.\n\u2022 The messages between machines are unchanged, so a host or player still on Cheats Menu 0.4.0 works with 0.5.0 as before.",
+          "version": "0.5.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.4.\n\u2022 New world settings, under \"For everyone\" (off until you turn them on):\n   \u2022 Museum artifacts on the map: every player sees where the museum artifacts this world hasn't found yet can be had, on their own map and minimap. Dig spots and loose items, the caves, the lab and the temple at their entrance, the four sewer grates, the fishing waters for the sea artifacts, and one icon on each of the three treasure map vendors. The text under an icon names the collection and gives a hint (\"Inside the cave\", \"Wizard potion: Sleep\", \"Treasure maps: 5 left\"). An icon goes when that artifact is found; a place with several artifacts shrinks its list. Rare random drops (vases, fences, mine ore) aren't marked. On the island and in Space, where the artifacts inside buildings are marked at the way in (the black hole, the cargo bay lift, the mining lift) or at their spot.\n   \u2022 Uncaught fish on the map: the island's fishing waters that still hold a fish this world hasn't caught get an icon, \"Uncaught fish: N\". Tapping it lists the species, rare first. Junk and the museum's sea artifacts aren't counted. Nothing in Space, where the game keeps no fish record. The fish list comes from the game, so it follows its own fishing book.\n\u2022 New console commands artifacts and fish (like presents) say how many icons a world shows.\n\u2026",
+          "version": "0.4.0"
+        }
+      ],
       "icon": "CheatsMenu-IL2CPP/icon-32ab6c92264c.png",
       "screenshots": [
         "CheatsMenu-IL2CPP/c15c2c4d727f.jpg",
@@ -27,6 +91,28 @@
       ]
     },
     "Disasters": {
+      "changes": [
+        {
+          "text": "\u2022 Fixed: helicopters lost their rotor when they only touched the sea or a flood's shallows, and could not take off again. Now the water has to be above the middle of the helicopter.\n\u2022 Where Disasters is off for the world, its rule that water stops engines is off too.",
+          "version": "0.3.2"
+        },
+        {
+          "text": "\u2022 Fixed: the city tunnel looked flooded in a storm and after a flood, and cars lost their engine in it.\n\u2022 Tsunamis run about two and a half times as fast. On foot you can't outrun the wave any more, in a car you might. Go when the sirens sound: once it is at the shore it's mostly too late.\n\u2022 Tsunamis come from the south, the east or the west, and each one runs a bit slower or faster. The warning says where it comes from.\n\u2022 New fine-tuning: tsunamisea and tsunamiland, the wave's speed.\n\u2022 Tsunamis roll boats over when they are hit side-on. Whoever is in one that turns over ends up in the water.\n\u2022 Big ships heel and stay up.\n\u2022 Swimmers at sea are no longer thrown out of a tsunami's crest.\n\u2022 A strong current sweeps everything along: out toward the wave before it arrives, inland with it, and back as the water drains.\n\u2022 Bumper boats and pool toys float up when a flood covers their pool. The bumper boats go back into it afterwards.\n\u2022 New fine-tuning: tsunamiroll and tsunamicurrent.",
+          "version": "0.3.1"
+        },
+        {
+          "text": "\u2022 New: tsunamis. Start one from the Disasters menu, in three sizes: Beach (small), City (medium) or Farm (big).\n\u2022 The sirens sound and the sea pulls back. Then one giant breaking wave comes in and turns into a flood. Time to run!\n\u2022 The wave knocks you down and sweeps you off. You can't drown until the water has got as far as it goes.\n\u2022 Boats ride the wave, and can flip.\n\u2022 Known limits: tsunamis don't come by themselves yet, and the wave has no sound of its own yet. A Farm (big) one can't be outrun from everywhere.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
+          "version": "0.3.0"
+        },
+        {
+          "text": "\u2022 New: floods. Choose how high: the beach, the city, the farm, or Mountain (huge), which leaves little more than the snow village dry. Your world is backed up first, as before a tornado.\n\u2022 New: a storm sea. Rain and storms raise big waves that run over flooded land, and boats climb, roll and can tip over.\n\u2022 People swim in the waves, and can climb aboard boats and out onto ledges.\n\u2022 Each summon button now opens a page of choices: how high or how big, how many, how long.\n\u2022 One new setting says how often disasters come, and a slider each says how likely each one is.\n\u2022 Floods can now come by themselves. Tornados come less often by default (your old choice is carried over), and a supertornado comes alone.\n\u2022 With the Cheats Menu's No knockouts on, tornados still take you and your vehicle.\n\u2022 Cars, planes and helicopters have no drive while they float or are under water.\n\u2022 A flood leaves mud and litter behind, and it gets cleaned up over time.\n\u2022 A boat left hanging in the air with nobody near is put back or set down.\n\u2022 Known limits: you can't climb out while holding something, and if you drown very deep, coming back can take over a minute.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
+          "version": "0.2.0"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.5.0. CWAN updates it for you.\n\u2022 Plays better beside other mods. A tornado tells them what it is carrying, so they can leave it alone, and it leaves alone what another mod is holding.\n\u2022 A tornado that is still forming takes low planes again.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
+          "version": "0.1.2"
+        }
+      ],
       "icon": "Disasters/icon-1fd86700ba9f.png",
       "screenshots": [
         "Disasters/709a0ffbad1f.jpg",
@@ -37,6 +123,28 @@
       ]
     },
     "EasyButtons": {
+      "changes": [
+        {
+          "text": "\u2022 Open and close a vehicle's door or back while driving: press C (D-pad Left on a controller), the same key as in Helicopter Doors. The game shows the hint beside the other driving controls. It works in every vehicle with a red door button, and on the tractor's trailer from the tractor.\n\u2022 In the flying car and the space ships with a door button it's V (D-pad Down), because the game uses C there for flying and landing gear.\n\u2022 Settings, under Mods > All worlds > Easy Buttons: how close you have to be to press a button (0.6 to 3 m, 1.2 m as before), and a switch for the door key.",
+          "version": "1.2.0"
+        },
+        {
+          "text": "\u2022 The F prompt shows from further away (1.2 m instead of 0.8 m). Next to a car's button, move a bit further to the side to get into the car.",
+          "version": "1.1.1"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later. On the host, a guest's press is now checked through the toolkit's RPC guard (ModRpc) instead of a patch on the game's handler; it works the same.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 The F prompt shows from further away (0.8 m instead of 0.6 m), so you don't have to bump into the button first. Next to a car's button, take a full step to the side to get into the car.",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 Stand at a red button and press F (Y on a controller) to press it, instead of grabbing it with your arms. The button F would press gets a yellow outline, in the same colour as a selected button in the game's menus, and the game's own \"Interact\" prompt shows. No settings: it's on whenever it's installed.\n\u2022 Right at a car's red button, F presses the button. Take one step to the side and F gets into the car as normal. No outline means F won't press it.\n\u2022 Works for every split-screen player, each with their own outline. Each button keeps the game's 2-second wait between presses, and buttons a mission has switched off can't be pressed.\n\u2022 Online, guests can use F too. If the host has the mod as well, the host checks each press like a grab. Not tested on two PCs yet.\n\u2022 Needs ModdingToolkit 0.4.2 or later. For game 0.9.6.5 to 1.2.",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "EasyButtons/icon-c0a0fe1ced95.png",
       "screenshots": [
         "EasyButtons/272132e30246.jpg",
@@ -45,6 +153,16 @@
       ]
     },
     "GraphicsOverhaul": {
+      "changes": [
+        {
+          "text": "\u2022 The older ray-marched clouds are gone, with their Clouds.Renderer setting: the sphere clouds are the only ones.\n\u2022 A clouds console command (F6) to try out skies: hold a kind of sky, pin the cover, size, darkness or wind, then let go. Nothing is saved.",
+          "version": "0.1.1"
+        },
+        {
+          "text": "\u2022 A new sky: lit by the sun and the moon, blue overhead and paler at the horizon, with warm dawns and dusks, a glow around the sun and a dark night. Fog and rain grey it over, and distant land and sea fade into the same haze as the horizon.\n\u2022 3D clouds instead of the game's flat ones: puffy cumulus that drift with the wind and slowly grow, split and fade, lit by the sun and the moon from any side.\n\u2022 The clouds follow the weather. Clear weather picks a new sky about every 12 minutes, from completely clear to towering cumulus or a high overcast; fog, rain and storms each have their own. The clouds change faster while the weather turns.\n\u2022 Clouds.Quality: Low for older graphics cards, Medium (default), High for the fastest.\n\u2022 Game 1.1 and 1.2. Space keeps its own sky; the main menu gets the new sky with the game's clouds. Needs ModdingToolkit 0.4.3 or later.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "GraphicsOverhaul/icon-a0ec575b61ca.png",
       "screenshots": [
         "GraphicsOverhaul/50481aa465f3.jpg",
@@ -55,6 +173,12 @@
       ]
     },
     "HelicopterDoors": {
+      "changes": [
+        {
+          "text": "\u2022 First release. The cargo and rescue helicopters get a sliding side door that closes with a collider. Open and close it with the red buttons inside and outside (F, Y on a controller, or grab), or with C (D-pad Left) from the pilot's seat.\n\u2022 Online: everyone in the game needs the mod. The host runs the door; late joiners see its current state.\n\u2022 Game 1.1 and 1.2 only. Off on older builds.",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "HelicopterDoors/icon-aa84218c57b6.png",
       "screenshots": [
         "HelicopterDoors/109c14124aae.jpg",
@@ -64,19 +188,141 @@
         "HelicopterDoors/783495d71959.jpg"
       ]
     },
+    "HostTools": {
+      "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.6.0. WobblyScript is optional.\n\u2022 Script calls: with WobblyScript 1.0 or a later 1.x installed, script packs get four modules, hosttools.info, hosttools.emotes, hosttools.kick and hosttools.ban. They are listed in docs/script-calls.md. Neither mod needs the other.\n\u2022 Kick and ban by a script need the host's permission for that pack, never touch the host's PC or staff, are limited per pack, write an audit line and show the host a banner.\n\u2022 A script can see which emote a player used, also a player without mods.\n\u2022 Api.PlayerKicked now also fires for a kick another mod makes through ModPlayer.Disconnect.",
+          "version": "0.3.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.6.0. Game 1.2: the Steam exe, the Crossplay exe and PC Game Pass.\n\u2022 PC Game Pass build (HostTools-IL2CPP zip), so a Game Pass player can host. Each PC is listed with its Epic ID. The README has what works there.\n\u2022 On a Game Pass host, kicking only one split-screen guest isn't possible yet (Api.Result.Unavailable): kick the whole PC. The weather lock there puts the locked weather back within about half a second.\n\u2022 The host's own PC shows its platform ID in the players list.\n\u2022 bans.json from 0.1.0 is read as it is; an IPv6 ban's scope is dropped and saved so with the next change.\n\u2022 Any listed ban can be unbanned, also one whose ID isn't valid.\n\u2022 Api.Ban, Unban and IsBanned by ID check the ID's shape.\n\u2022 The travel rule and the phone box run on the toolkit's RPC rules.\n\u2022 Friends only holds from the moment the lobby is made; before, it could be listed as public briefly.\n\u2022 Closing joins no longer carries over to the next lobby when you host again right after leaving.\nKnown problems:\n\u2022 The game can crash if the host loses its connection to Epic while hosting online (Crossplay and PC Game Pass). It's a bug in the game and happens without mods too. Changing the join setting, player limit or lobby name while the connection is down makes it more likely.\n\u2026",
+          "version": "0.2.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.10. Game 1.2, both exes (Steam and Crossplay).\n\u2022 Custom games only: every rule and action applies in an online game started from the toolkit's \"Custom Multiplayer Game\" window (Custom Game on the World page), whose Host Tools section sets max players and friends only. The game's own Host button stays vanilla. [Dev] TreatEveryHostAsCustom is for tests.\n\u2022 The Server window (F8, or from the Tab menu's Server page): settings, players, bans, announce, world, rules and log as tabs.\n\u2022 Lobby name: the name in the game's server browser (the Steam lobby's lobbyname, the Crossplay session's SERVER_NAME), set in the Custom Game window or while hosting.\n\u2022 Max players 2 to 16 (default 8), split-screen players included. It changes the running lobby too; lowering it below the player count closes joins and drops nobody. The arcade keeps the game's 4. The Custom Game window says that walls past 2000 m need every player to have Playable Area Expansion.\n\u2022 Close joins, friends only, and the player count, on a \"Server\" entry in the Tab menu (the host's first player).\n\u2022 Close joins and the live cap now apply to split-screen guests joining from PCs already in the game; a refused guest's PC gets a banner.\n\u2026",
+          "version": "0.1.0"
+        }
+      ]
+    },
     "LostAndFound": {
+      "changes": [
+        {
+          "text": "\u2022 Now on PC Game Pass too (game version 1.2).\n\u2022 Fixed the water zone check: on Game Pass the mod could not hook one of the game's methods, so it did nothing there. It now reads the game's own water mask mark, on Steam too.\n\u2022 An item that was already inside a dry room below sea level when the mod first saw it, or whose dry room was removed around it, is now treated the way the game treats it.\n\u2022 If the mod can't work on a game version, its settings page and the log now say so.\nGame versions: 1.0, 1.1 and 1.2 on Steam, 1.2 on PC Game Pass. Tested in the game on Steam 1.2.0.0 and Game Pass 1.2.0.0. Steam 1.1.0.0 and 1.0.0.3 were only checked by reference for this version, and 0.9.6.5 is untested.",
+          "version": "0.1.1"
+        },
+        {
+          "text": "\u2022 First version. Needs ModdingToolkit 0.7.0.\n\u2022 Artifacts and mission items float in deep water instead of vanishing.\n\u2022 They stay where they are while a player is within 30 m.\n\u2022 When their area unloads they are kept, and go back to their original place after 5 minutes (1 to 30, in the settings).\n\u2022 Come within 30 m of an item's original place while nobody is near the item, and it is moved back there.\n\u2022 A kill barrier no longer destroys them. They are put on solid ground nearby, or sent back.\n\u2022 The host's game runs it, and only the host needs it.\nGame versions: 1.0, 1.1 and 1.2 on Steam.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "LostAndFound/icon-7069c0f0e021.png"
     },
     "LostAndFound-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Now on PC Game Pass too (game version 1.2).\n\u2022 Fixed the water zone check: on Game Pass the mod could not hook one of the game's methods, so it did nothing there. It now reads the game's own water mask mark, on Steam too.\n\u2022 An item that was already inside a dry room below sea level when the mod first saw it, or whose dry room was removed around it, is now treated the way the game treats it.\n\u2022 If the mod can't work on a game version, its settings page and the log now say so.\nGame versions: 1.0, 1.1 and 1.2 on Steam, 1.2 on PC Game Pass. Tested in the game on Steam 1.2.0.0 and Game Pass 1.2.0.0. Steam 1.1.0.0 and 1.0.0.3 were only checked by reference for this version, and 0.9.6.5 is untested.",
+          "version": "0.1.1"
+        },
+        {
+          "text": "\u2022 First version. Needs ModdingToolkit 0.7.0.\n\u2022 Artifacts and mission items float in deep water instead of vanishing.\n\u2022 They stay where they are while a player is within 30 m.\n\u2022 When their area unloads they are kept, and go back to their original place after 5 minutes (1 to 30, in the settings).\n\u2022 Come within 30 m of an item's original place while nobody is near the item, and it is moved back there.\n\u2022 A kill barrier no longer destroys them. They are put on solid ground nearby, or sent back.\n\u2022 The host's game runs it, and only the host needs it.\nGame versions: 1.0, 1.1 and 1.2 on Steam.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "LostAndFound-IL2CPP/icon-7069c0f0e021.png"
     },
     "MapOverlay": {
+      "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 With Build Mode 0.2.0: copy what you point at, and get the last thing you had in your hand again.\n\u2022 With Build Mode 0.2.0: walls, fences, stairs, steps and ramps can be put higher or lower than their place, and still move with their house.\n\u2022 With Build Mode 0.2.0: see what a button is linked to, and link it to other doors and lamps. Undo says \"linked\" and \"unlinked\".\n\u2022 The island's grass no longer sticks through floors you build. Bushes stay.\n\u2022 Which place wins: the first one the view goes through, nothing through a wall. Places out from a house's walls give way to the house's own. Where the same wall stands already, it's red.\n\u2022 Steps and ramps go anywhere, on land too, and have a place at a house's entrance.\n\u2022 The roof that joins with its neighbours is the only \"Roof\"; the old one is called \"One-piece roof\". Saved worlds load as before.\n\u2022 Spawn points are hidden and not solid, except while somebody builds. Beside Build Mode 0.1.0 they stay shown.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 A fine tuned turn of a tenth of a degree is kept.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.\n\u2026",
+          "version": "0.2.0"
+        },
+        {
+          "text": "First release. Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 Saves your changes to the island in a file next to the world's save, and applies them again when you load it.\n\u2022 Keeps older copies of that file, and opens the newest good one if the file gets damaged.\n\u2022 Leaves the things missions need alone, unless you turn that protection off.\nUsed by Build Mode, which is where you make the changes.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "MapOverlay/icon-b68a41bca8ed.png"
     },
     "MapOverlay-IL2CPP": {
+      "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 With Build Mode 0.2.0: copy what you point at, and get the last thing you had in your hand again.\n\u2022 With Build Mode 0.2.0: walls, fences, stairs, steps and ramps can be put higher or lower than their place, and still move with their house.\n\u2022 With Build Mode 0.2.0: see what a button is linked to, and link it to other doors and lamps. Undo says \"linked\" and \"unlinked\".\n\u2022 The island's grass no longer sticks through floors you build. Bushes stay.\n\u2022 Which place wins: the first one the view goes through, nothing through a wall. Places out from a house's walls give way to the house's own. Where the same wall stands already, it's red.\n\u2022 Steps and ramps go anywhere, on land too, and have a place at a house's entrance.\n\u2022 The roof that joins with its neighbours is the only \"Roof\"; the old one is called \"One-piece roof\". Saved worlds load as before.\n\u2022 Spawn points are hidden and not solid, except while somebody builds. Beside Build Mode 0.1.0 they stay shown.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 A fine tuned turn of a tenth of a degree is kept.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.\n\u2026",
+          "version": "0.2.0"
+        },
+        {
+          "text": "First release. Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 Saves your changes to the island in a file next to the world's save, and applies them again when you load it.\n\u2022 Keeps older copies of that file, and opens the newest good one if the file gets damaged.\n\u2022 Leaves the things missions need alone, unless you turn that protection off.\nUsed by Build Mode, which is where you make the changes.",
+          "version": "0.1.0"
+        }
+      ],
       "icon": "MapOverlay-IL2CPP/icon-b68a41bca8ed.png"
     },
+    "ModdingToolkit": {
+      "changes": [
+        {
+          "text": "\u2022 Fixed in the game: a crash when a host's connection to Epic drops: the game released the same lobby update several times (Crossplay and Game Pass). Can be switched off.\n\u2022 Fixed in the game: a friends-only game is friends-only from its first moment. Can be switched off.\n\u2022 The wait before a kick or ban is now counted on the real clock, and the log says so when it took over a second longer.\n\u2022 A command run by nobody no longer shares its cooldown with player 0.\n\u2022 ModdingToolkit.Testing: PrepareOptionOnlyHost, HostEosAlone and OptionOnlyHostRefused; FriendsOnlyLobbies counts the toolkit's own lobbies too.",
+          "version": "0.7.1"
+        },
+        {
+          "text": "Additions, and two changes to bind: a bound key no longer runs while the keyboard's player has the mods menu or a toolkit window open, a prompt, the on-screen keyboard, the pause menu, Options or the Mods window up, or flies a ModFlyCamera (the game's own shop, wardrobe and map screens aren't covered); and Ctrl, Shift or Alt alone, which never worked, are refused.\n\u2022 bind says when the game or a mod's key setting already uses the key (both happen).\n\u2022 Net.TryPlatformIdOf: like PlatformIdOf, and says whether the ID could be read.\n\u2022 ModdingToolkit.Testing: JoinHostAgain, for a client the host threw out. KitProbe.PressBind, KitProbe.FeedPointer.\n\u2022 ModFlyCamera buttons: ModFlyButton.Delete (the right stick's click, X, Delete) and Menu (Y, Tab); TurnFine, a hint's picture of Shift and the wheel; WheelFine, a wheel's notch with Shift. A touchpad's small scroll amounts add up to notches; the log says what the first five swipes were made of. Raise and Lower are Ctrl and the wheel now. While a player flies, Tab and the right stick's click don't open the mods menu, and afterwards only once the button has been up. New: ModWindowOptions.TabCloses. ModdingToolkit.Testing: KitProbe.FlyWheel, FeedMenuButton, MenuHotkeyAllowed.\n\u2026",
+          "version": "0.7.0"
+        },
+        {
+          "text": "Additions only. No released member changed or was removed.\n\u2022 Added: the vehicle pipeline for planes and helicopters (ModVehiclePipeline: stages Read, HostControls, ValuesBefore; OwnMovement, one owner per role with the \"Plane flight\" pick; Push, one-step and lasting; OwnerOf, IsOwnerUnknown, OwnerChanged; ModVehicle, ModModifier, ModOrder, ModPipelineHook).\n\u2022 Added: ModPhysics.Since and ModMotion, ModPhysics.Available.\n\u2022 How pushes behave:\n   \u2022 A lasting push carries a flown plane or helicopter along and is 95 % gone after about a second.\n   \u2022 On a plane the normal game flies, only the part along the nose lasts.\n   \u2022 A helicopter's sideways part fades by the game's own, slower rule.\n   \u2022 Lasting pushes inside one second add up with no cap.\n   \u2022 On a vehicle whose controls are off, or that has no driver, a push is a plain velocity change that nothing eases.\n   \u2022 Mods that patch the plane's flight themselves keep flying it, and lasting pushes are fed again after them on the axes they write.\n   \u2022 A lasting push up on a helicopter raises where it hovers.\n\u2022 The Pipelines page lists planes and helicopters; pipeline planes, pipeline hooks on|off.\n\u2026",
+          "version": "0.6.0"
+        },
+        {
+          "text": "Additions, and one change to the game itself. No released member changed or was removed. From 0.5.0, until 1.0, released members may change in an organized way: each change is listed here with what to use instead.\n\u2022 Fixed (the game): the vehicle camera at high frame rates. The game decides a vehicle is standing when it moves less than 0.1 m in one frame, so at 144 fps a car under about 32 mph counted as standing and the camera stopped following it. The toolkit now decides from the speed (smoothed over 0.1 s, standing under 6 m/s, reversing as before), on Steam and Game Pass, for the game's camera and for mods that read its timer. Below 6 m/s (13 mph) the camera waits as when standing, at every frame rate. Setting: Mods > Modding Toolkit > \"Fix the vehicle camera at high frame rates\" (on). If a game update changes the camera code, the fix switches itself off and says so in the log and on that row.\n\u2022 Added: ModPhysics.Claim (a Rigidbody or a ModPlayer), IsClaimed, and the Claimed and Released events, with ModClaim and ModClaimEvent: \"I'm holding this\", counted, so other mods can leave a held body alone. Claims are known on this PC only. Letting go of a vehicle: switch it back on first, then dispose the claim.\n\u2026",
+          "version": "0.5.0"
+        },
+        {
+          "text": "Additions, and two changes noted below.\n\u2022 ModWorldStore: a safe text file per world, in the save slot's Mods/ folder. Writes go through a temp file that's read back and checked, failed writes are retried, the last backups are kept, and a damaged or missing file is recovered from the newest good one. The mod judges its own text (ModWorldStoreVerdict); State says what happened. The file name starts with the mod's GUID, and Save works in a ModWorld.Unloading handler.\n\u2022 ModWorldObjects: the world's own loose objects. A mod names prefabs with Track; each object then has an origin (where its scene's file puts it) that's the same after every reload. Fix, Loosen, Delete, Respawn, and Near for what a player is facing. Works on the machine that owns the world.\n\u2022 The Mods menu on a client says when the host has no ModdingToolkit.\n\u2022 ModdingToolkit.Testing: the self-test waits for the game's save list before the main-menu checks (Steam started after the game).\n\u2022 ModdingToolkit.Testing: several self-tests can share an offline run too: the one with Auto on drives and the others are its guests, whose sections run only if the driver calls them. A log line says so.\n\u2026",
+          "version": "0.4.10"
+        }
+      ]
+    },
+    "ModdingToolkit-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Fixed in the game: a crash when a host's connection to Epic drops: the game released the same lobby update several times (Crossplay and Game Pass). Can be switched off.\n\u2022 Fixed in the game: a friends-only game is friends-only from its first moment. Can be switched off.\n\u2022 The wait before a kick or ban is now counted on the real clock, and the log says so when it took over a second longer.\n\u2022 A command run by nobody no longer shares its cooldown with player 0.\n\u2022 ModdingToolkit.Testing: PrepareOptionOnlyHost, HostEosAlone and OptionOnlyHostRefused; FriendsOnlyLobbies counts the toolkit's own lobbies too.",
+          "version": "0.7.1"
+        },
+        {
+          "text": "Additions, and two changes to bind: a bound key no longer runs while the keyboard's player has the mods menu or a toolkit window open, a prompt, the on-screen keyboard, the pause menu, Options or the Mods window up, or flies a ModFlyCamera (the game's own shop, wardrobe and map screens aren't covered); and Ctrl, Shift or Alt alone, which never worked, are refused.\n\u2022 bind says when the game or a mod's key setting already uses the key (both happen).\n\u2022 Net.TryPlatformIdOf: like PlatformIdOf, and says whether the ID could be read.\n\u2022 ModdingToolkit.Testing: JoinHostAgain, for a client the host threw out. KitProbe.PressBind, KitProbe.FeedPointer.\n\u2022 ModFlyCamera buttons: ModFlyButton.Delete (the right stick's click, X, Delete) and Menu (Y, Tab); TurnFine, a hint's picture of Shift and the wheel; WheelFine, a wheel's notch with Shift. A touchpad's small scroll amounts add up to notches; the log says what the first five swipes were made of. Raise and Lower are Ctrl and the wheel now. While a player flies, Tab and the right stick's click don't open the mods menu, and afterwards only once the button has been up. New: ModWindowOptions.TabCloses. ModdingToolkit.Testing: KitProbe.FlyWheel, FeedMenuButton, MenuHotkeyAllowed.\n\u2026",
+          "version": "0.7.0"
+        },
+        {
+          "text": "Additions only. No released member changed or was removed.\n\u2022 Added: the vehicle pipeline for planes and helicopters (ModVehiclePipeline: stages Read, HostControls, ValuesBefore; OwnMovement, one owner per role with the \"Plane flight\" pick; Push, one-step and lasting; OwnerOf, IsOwnerUnknown, OwnerChanged; ModVehicle, ModModifier, ModOrder, ModPipelineHook).\n\u2022 Added: ModPhysics.Since and ModMotion, ModPhysics.Available.\n\u2022 How pushes behave:\n   \u2022 A lasting push carries a flown plane or helicopter along and is 95 % gone after about a second.\n   \u2022 On a plane the normal game flies, only the part along the nose lasts.\n   \u2022 A helicopter's sideways part fades by the game's own, slower rule.\n   \u2022 Lasting pushes inside one second add up with no cap.\n   \u2022 On a vehicle whose controls are off, or that has no driver, a push is a plain velocity change that nothing eases.\n   \u2022 Mods that patch the plane's flight themselves keep flying it, and lasting pushes are fed again after them on the axes they write.\n   \u2022 A lasting push up on a helicopter raises where it hovers.\n\u2022 The Pipelines page lists planes and helicopters; pipeline planes, pipeline hooks on|off.\n\u2026",
+          "version": "0.6.0"
+        },
+        {
+          "text": "Additions, and one change to the game itself. No released member changed or was removed. From 0.5.0, until 1.0, released members may change in an organized way: each change is listed here with what to use instead.\n\u2022 Fixed (the game): the vehicle camera at high frame rates. The game decides a vehicle is standing when it moves less than 0.1 m in one frame, so at 144 fps a car under about 32 mph counted as standing and the camera stopped following it. The toolkit now decides from the speed (smoothed over 0.1 s, standing under 6 m/s, reversing as before), on Steam and Game Pass, for the game's camera and for mods that read its timer. Below 6 m/s (13 mph) the camera waits as when standing, at every frame rate. Setting: Mods > Modding Toolkit > \"Fix the vehicle camera at high frame rates\" (on). If a game update changes the camera code, the fix switches itself off and says so in the log and on that row.\n\u2022 Added: ModPhysics.Claim (a Rigidbody or a ModPlayer), IsClaimed, and the Claimed and Released events, with ModClaim and ModClaimEvent: \"I'm holding this\", counted, so other mods can leave a held body alone. Claims are known on this PC only. Letting go of a vehicle: switch it back on first, then dispose the claim.\n\u2026",
+          "version": "0.5.0"
+        },
+        {
+          "text": "Additions, and two changes noted below.\n\u2022 ModWorldStore: a safe text file per world, in the save slot's Mods/ folder. Writes go through a temp file that's read back and checked, failed writes are retried, the last backups are kept, and a damaged or missing file is recovered from the newest good one. The mod judges its own text (ModWorldStoreVerdict); State says what happened. The file name starts with the mod's GUID, and Save works in a ModWorld.Unloading handler.\n\u2022 ModWorldObjects: the world's own loose objects. A mod names prefabs with Track; each object then has an origin (where its scene's file puts it) that's the same after every reload. Fix, Loosen, Delete, Respawn, and Near for what a player is facing. Works on the machine that owns the world.\n\u2022 The Mods menu on a client says when the host has no ModdingToolkit.\n\u2022 ModdingToolkit.Testing: the self-test waits for the game's save list before the main-menu checks (Steam started after the game).\n\u2022 ModdingToolkit.Testing: several self-tests can share an offline run too: the one with Auto on drives and the others are its guests, whose sections run only if the driver calls them. A log line says so.\n\u2026",
+          "version": "0.4.10"
+        }
+      ]
+    },
     "MultipleHouses": {
+      "changes": [
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later.\n\u2022 The game's one-house check is now passed by setting the other houses aside while a house is added (they go back right after), instead of rewriting the game's code. The order of the list, the home and the limit work as before.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.5 or later. The notices (\"House limit reached\", \"New home\") are now shown by the toolkit, and the \"Make this my home\" button is made by it. They should look and work as before. If a notice can't be shown as a prompt, it appears in the player's feed instead.\n\u2022 Not retested online.",
+          "version": "1.0.2"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.0 or later. The toolkit now applies the mod's patches (all or nothing) and answers who has the mod online, instead of the mod's own code for both. Nothing should change in game: retested in single player by the automated in-game test; online play isn't tested yet.\n\u2022 On a game version where it switches itself off, the This world page says so in the toolkit's words, then \"Houses work as in the normal game.\"",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 Each world gets a house limit, in pause > Mods > This world: 1 (the normal game), 2, 3, a fair share of each area's houses for 4, 3 or 2 players, or no limit. The limit counts per area, the island and Space separately, and a fair share is worked out per area: \"4 players (5/2)\" means 5 on the island and 2 in Space. Any number from 0 (no limit) to 100 from the console: config cwan.multiplehouses Houses.Limit <number> (-2 to -4 for the fair shares). Every world starts at 1.\n\u2022 At the limit, a short notice says how many houses you own and how many the world allows, instead of the game's offer to sell your newest house. You sell a particular house at its own sign. The notice (\"House limit reached\") is in English; its OK button uses the game's own text.\n\u2022 No money is taken for a house that can't be added.\n\u2022 Home is where you start when the world loads and where your pet sleeps. Buying another house keeps your home, unless you switch \"Make this my home\" to Yes on its sign. An owned house's sign has a \"Make this my home\" button when you own two or more houses there.\n\u2022 Online, the host's limit applies, and each player who wants extra houses needs the mod. A player without it stays at one house.\n\u2022 For game 1.0 to 1.2. On other versions the mod switches itself off and houses work as in the normal game.\n\u2022 Needs ModdingToolkit 0.3.0 or later.\n\u2026",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "MultipleHouses/icon-895f8c37b64d.png",
       "screenshots": [
         "MultipleHouses/fea777641a72.jpg",
@@ -86,6 +332,28 @@
       ]
     },
     "PlayableAreaExpansion": {
+      "changes": [
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later. Nothing changes in game on Steam.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet.",
+          "version": "1.2.0"
+        },
+        {
+          "text": "\u2022 Online, the host's current border is sent to everyone who has the mod, so late joiners match it. When everyone connected has the mod and the area is large enough to need it, the network's position limit is widened to 12.5 km.",
+          "version": "1.1.2"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.0 or later. The toolkit now applies the mod's two patches all or nothing, and the mod reads that instead of checking the patched method names itself. Nothing should change in game: retested in single player by the automated in-game test.",
+          "version": "1.1.1"
+        },
+        {
+          "text": "\u2022 Per world: the mod is off in every world until you switch it on in pause > Mods > This world. Two checkboxes (raise the ceiling, push the walls out) and the two sizes as steps, saved with the world. Apply asks you to confirm.\n\u2022 A bigger area applies at once. A smaller one applies the next time the world loads.\n\u2022 Players who join with the mod get the host's values (not tested yet).\n\u2022 The global settings in cwan.playableareaexpansion.cfg are gone. Worlds that had the bigger area with 1.0 are vanilla until you switch it on there.\n\u2022 Needs ModdingToolkit 0.3.0 or later.\n\u2022 Tested in single player by the automated in-game test on 1.0.0.3 (Steam build) and on 1.1.0.0 and 1.2.0.0 (Steam and Crossplay builds), with ModdingToolkit 0.3.0. The pause-menu page itself was not checked on screen.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 Raises the ceiling to 1500 m (vanilla 495) and moves the walls out to 3000 m from the island's centre (vanilla 1495). The border keeps the vanilla rules: a hard hit explodes planes and helicopters. The force field is refitted to the new border.\n\u2022 Keeps the border's colliders switched on. The game switches them on only near the old edge, which would have let planes through the moved walls.\n\u2022 Past the island's edge (1500 m): a seabed at the visible sand's height (y -19), colliders on the three ships out there, and no more vehicles freezing in mid-air or despawning.\n\u2022 Settings in BepInEx/config/cwan.playableareaexpansion.cfg: Enabled, CeilingHeight, WallDistance.\n\u2022 For game 1.0 to 1.2. Tested in single player by an automated in-game test on 1.0.0.3 (Steam build only; it has no other) and on 1.1.0.0 and 1.2.0.0 (Steam and Crossplay builds). Not for 0.9.x, where the force field can't be moved.",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "PlayableAreaExpansion/icon-6ed6234c5d52.png",
       "screenshots": [
         "PlayableAreaExpansion/f94955211f05.jpg",
@@ -96,6 +364,20 @@
       ]
     },
     "VehicleHandling": {
+      "changes": [
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.6.0, which also fixes the car camera at high frame rates. In CWAN, press Update all and Apply. If a mod still offers an update, do it once more.\n\u2022 When something pushes a plane in the air, a gust from another mod for example, the plane is now carried along for about a second. Before, it shrugged most pushes off.\n\u2022 When another mod picks up your car, motorcycle or plane and says so, Vehicle Handling leaves it alone until it lets go.\n\u2022 If you have two mods that change how planes fly, you can choose which one does it: Mods, Modding Toolkit, \"Plane flight\".\n\u2022 Without other mods pushing you around, everything drives and flies as in 1.0.1.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 When a tornado from the Disasters mod throws your plane or helicopter, the view no longer spins with it.",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 First release, for game 1.2 on Steam.\n\u2022 Cars, trucks and small vehicles: less steering at speed, help against growing slides, a softer brake and handbrake, and the body leans in turns.\n\u2022 Motorcycles lean into turns and can brake in them. The three-wheeler no longer tips from steering alone on flat ground.\n\u2022 Planes slow down in a climb, speed up in a dive and glide when too slow, with optional landing help.\n\u2022 Planes and helicopters are steered with keys or the left stick instead of the camera. The old way is still in the settings.\n\u2022 A softer camera behind cars, planes and helicopters.\n\u2022 One settings page, with Light, Medium and Heavy feels and separate values for each group of vehicles.\n\u2022 Online, the host's game decides how vehicles drive and fly. Not tested on two PCs yet.",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "VehicleHandling/icon-4530df797511.png",
       "screenshots": [
         "VehicleHandling/b40702c9ad21.jpg",
@@ -106,6 +388,16 @@
       ]
     },
     "WobblyScript": {
+      "changes": [
+        {
+          "text": "No change to the mod itself.\n\u2022 New manual in docs/: every script call with a mark for who it works for, and a page on what players without mods see and can do.\n\u2022 The list of Lua's own functions moved to docs/lua-builtins.md.\n\u2022 For pack authors: the call list is now checked against the code on every release, and compared with the release before.",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 Script packs: Lua game modes and add-ons that run on the host's PC. Only the host installs it. A second PC without the mod has joined and played Tag over the local network.\n\u2022 Tag, a game mode that comes inside WobblyScript. Settings for round length, play area and gathering everyone.\n\u2022 Tag: whoever is \"it\" plays without their outfit and gets it back afterwards.\n\u2022 Packs are off until you choose them: per world under pause > Mods, or in the \"Script packs\" section of the Custom Multiplayer Game window, which also picks the starting game mode and remembers your choices.\n\u2022 One game mode runs at a time. Switch it under pause > Mods or with mode in the console (F6).\n\u2022 Some packs ask for a permission. You approve it once per PC and can take it back while the pack runs.\n\u2022 A pack that keeps failing is stopped until you go back to the main menu.",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "WobblyScript/icon-2e03f33288c8.png",
       "screenshots": [
         "WobblyScript/b94e1fb253d2.jpg",
@@ -115,6 +407,16 @@
       ]
     },
     "WobblyScript-IL2CPP": {
+      "changes": [
+        {
+          "text": "No change to the mod itself.\n\u2022 New manual in docs/: every script call with a mark for who it works for, and a page on what players without mods see and can do.\n\u2022 The list of Lua's own functions moved to docs/lua-builtins.md.\n\u2022 For pack authors: the call list is now checked against the code on every release, and compared with the release before.",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 Script packs: Lua game modes and add-ons that run on the host's PC. Only the host installs it. A second PC without the mod has joined and played Tag over the local network.\n\u2022 Tag, a game mode that comes inside WobblyScript. Settings for round length, play area and gathering everyone.\n\u2022 Tag: whoever is \"it\" plays without their outfit and gets it back afterwards.\n\u2022 Packs are off until you choose them: per world under pause > Mods, or in the \"Script packs\" section of the Custom Multiplayer Game window, which also picks the starting game mode and remembers your choices.\n\u2022 One game mode runs at a time. Switch it under pause > Mods or with mode in the console (F6).\n\u2022 Some packs ask for a permission. You approve it once per PC and can take it back while the pack runs.\n\u2022 A pack that keeps failing is stopped until you go back to the main menu.",
+          "version": "1.0.0"
+        }
+      ],
       "icon": "WobblyScript-IL2CPP/icon-2e03f33288c8.png",
       "screenshots": [
         "WobblyScript-IL2CPP/b94e1fb253d2.jpg",
