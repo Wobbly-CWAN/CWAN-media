@@ -15,7 +15,12 @@
           "version": "0.1.0"
         }
       ],
-      "icon": "BuildMode/icon-eef557632d63.png"
+      "icon": "BuildMode/icon-eef557632d63.png",
+      "screenshots": [
+        "BuildMode/e2945fdc3979.jpg",
+        "BuildMode/b451e4f6ad4d.jpg",
+        "BuildMode/0c85e206b21f.jpg"
+      ]
     },
     "BuildMode-IL2CPP": {
       "changes": [
@@ -32,7 +37,12 @@
           "version": "0.1.0"
         }
       ],
-      "icon": "BuildMode-IL2CPP/icon-eef557632d63.png"
+      "icon": "BuildMode-IL2CPP/icon-eef557632d63.png",
+      "screenshots": [
+        "BuildMode-IL2CPP/e2945fdc3979.jpg",
+        "BuildMode-IL2CPP/b451e4f6ad4d.jpg",
+        "BuildMode-IL2CPP/0c85e206b21f.jpg"
+      ]
     },
     "CheatsMenu": {
       "changes": [
