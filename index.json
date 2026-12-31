@@ -420,34 +420,12 @@
         "VehicleHandling/e6b4ec2bbe70.jpg"
       ]
     },
-    "WhereDidIPark": {
-      "changes": [
-        {
-          "text": "\u2022 Press K to remember where you stand. A line of text says how far that spot is and which way. The key and the text can be changed under Mods.\n\u2022 In your own worlds the spot is saved with the world, one for the island and one for Space. In a friend's world it lasts until you leave.\n\u2022 Needs ModdingToolkit 0.7.2 or later. For game 1.2.",
-          "version": "0.1.0"
-        }
-      ],
-      "icon": "WhereDidIPark/icon-396e2852b1f9.png",
-      "screenshots": [
-        "WhereDidIPark/98b7dbbae2ad.jpg",
-        "WhereDidIPark/bb7d14a82810.jpg"
-      ]
-    },
-    "WhereDidIPark-IL2CPP": {
-      "changes": [
-        {
-          "text": "\u2022 Press K to remember where you stand. A line of text says how far that spot is and which way. The key and the text can be changed under Mods.\n\u2022 In your own worlds the spot is saved with the world, one for the island and one for Space. In a friend's world it lasts until you leave.\n\u2022 Needs ModdingToolkit 0.7.2 or later. For game 1.2.",
-          "version": "0.1.0"
-        }
-      ],
-      "icon": "WhereDidIPark-IL2CPP/icon-396e2852b1f9.png",
-      "screenshots": [
-        "WhereDidIPark-IL2CPP/98b7dbbae2ad.jpg",
-        "WhereDidIPark-IL2CPP/bb7d14a82810.jpg"
-      ]
-    },
     "WobblyScript": {
       "changes": [
+        {
+          "text": "Fixed: in the Steam version on Windows, the game could freeze for two to three seconds while script packs were loading.",
+          "version": "1.1.1"
+        },
         {
           "text": "\u2022 Vote Kick, a bundled pack: the players vote someone out of a hosted game. It needs Host Tools 0.3.0 or newer on the host's PC and isn't listed without it. Players without mods vote with the emote wheel.\n\u2022 Three example packs to copy and try: King of the hill, Checkpoint dash and Prop storm. They are in docs/examples/ in the source.\n\u2022 New permissions for packs, each approved by the host: spawn props and vehicles; respawn players and shake their cameras; change the time of day and the weather, and start new days.",
           "version": "1.1.0"
@@ -471,6 +449,10 @@
     },
     "WobblyScript-IL2CPP": {
       "changes": [
+        {
+          "text": "Fixed: in the Steam version on Windows, the game could freeze for two to three seconds while script packs were loading.",
+          "version": "1.1.1"
+        },
         {
           "text": "\u2022 Vote Kick, a bundled pack: the players vote someone out of a hosted game. It needs Host Tools 0.3.0 or newer on the host's PC and isn't listed without it. Players without mods vote with the emote wheel.\n\u2022 Three example packs to copy and try: King of the hill, Checkpoint dash and Prop storm. They are in docs/examples/ in the source.\n\u2022 New permissions for packs, each approved by the host: spawn props and vehicles; respawn players and shake their cameras; change the time of day and the weather, and start new days.",
           "version": "1.1.0"
