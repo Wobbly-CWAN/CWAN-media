@@ -423,6 +423,10 @@
     "WobblyScript": {
       "changes": [
         {
+          "text": "\u2022 Vote Kick, a bundled pack: the players vote someone out of a hosted game. It needs Host Tools 0.3.0 or newer on the host's PC and isn't listed without it. Players without mods vote with the emote wheel.\n\u2022 Three example packs to copy and try: King of the hill, Checkpoint dash and Prop storm. They are in docs/examples/ in the source.\n\u2022 New permissions for packs, each approved by the host: spawn props and vehicles; respawn players and shake their cameras; change the time of day and the weather, and start new days.",
+          "version": "1.1.0"
+        },
+        {
           "text": "No change to the mod itself.\n\u2022 New manual in docs/: every script call with a mark for who it works for, and a page on what players without mods see and can do.\n\u2022 The list of Lua's own functions moved to docs/lua-builtins.md.\n\u2022 For pack authors: the call list is now checked against the code on every release, and compared with the release before.",
           "version": "1.0.1"
         },
@@ -441,6 +445,10 @@
     },
     "WobblyScript-IL2CPP": {
       "changes": [
+        {
+          "text": "\u2022 Vote Kick, a bundled pack: the players vote someone out of a hosted game. It needs Host Tools 0.3.0 or newer on the host's PC and isn't listed without it. Players without mods vote with the emote wheel.\n\u2022 Three example packs to copy and try: King of the hill, Checkpoint dash and Prop storm. They are in docs/examples/ in the source.\n\u2022 New permissions for packs, each approved by the host: spawn props and vehicles; respawn players and shake their cameras; change the time of day and the weather, and start new days.",
+          "version": "1.1.0"
+        },
         {
           "text": "No change to the mod itself.\n\u2022 New manual in docs/: every script call with a mark for who it works for, and a page on what players without mods see and can do.\n\u2022 The list of Lua's own functions moved to docs/lua-builtins.md.\n\u2022 For pack authors: the call list is now checked against the code on every release, and compared with the release before.",
           "version": "1.0.1"
