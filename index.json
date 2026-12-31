@@ -93,6 +93,10 @@
     "Disasters": {
       "changes": [
         {
+          "text": "\u2022 New: the power plant meltdown. Summon it from the menu, in three sizes. The plant sounds its alarm from its own speakers, and the alarm carries across town. It never comes by itself.\n\u2022 New: the plant really erupts. Its chimneys clog, swell and shiver, then blow like a volcano: fountains of glowing green goo, thick green smoke, goo running down the cooling towers, and a shaking ground near the plant.\n\u2022 New: goo all over the island, thickest at the plant and thinner farther away. It runs together into big blobs on roads and roofs and drips down walls. Green vapour rises from it and a green fog hangs about.\n\u2022 New: a ring on the ground shows where a big blob is about to land, so you can run.\n\u2022 New: the goo turns you and your car green. Run into it and you slip, drive into it and you slide and leave more behind.\n\u2022 New: clean it up with green mops or a fire engine's hose. A small bar shows how far the clean-up is. The goo dries up in about 7 to 8 minutes on its own, and faster with your help.\n\u2022 New: the power plant has its own green fire engines, \"as if it knew this would happen\". They turn up once the chimneys have blown. One drives up to wherever you are, and more crews get to work where goo has landed with mops and hoses, most of them near the plant.\n\u2022 New: the goo has its own sounds. It splats, splashes, squelches under your feet, and quietly pops around you. New fine-tuning: goosound, how loud they are.\n\u2026",
+          "version": "0.4.0"
+        },
+        {
           "text": "\u2022 Fixed: helicopters lost their rotor when they only touched the sea or a flood's shallows, and could not take off again. Now the water has to be above the middle of the helicopter.\n\u2022 Where Disasters is off for the world, its rule that water stops engines is off too.",
           "version": "0.3.2"
         },
@@ -107,19 +111,15 @@
         {
           "text": "\u2022 New: floods. Choose how high: the beach, the city, the farm, or Mountain (huge), which leaves little more than the snow village dry. Your world is backed up first, as before a tornado.\n\u2022 New: a storm sea. Rain and storms raise big waves that run over flooded land, and boats climb, roll and can tip over.\n\u2022 People swim in the waves, and can climb aboard boats and out onto ledges.\n\u2022 Each summon button now opens a page of choices: how high or how big, how many, how long.\n\u2022 One new setting says how often disasters come, and a slider each says how likely each one is.\n\u2022 Floods can now come by themselves. Tornados come less often by default (your old choice is carried over), and a supertornado comes alone.\n\u2022 With the Cheats Menu's No knockouts on, tornados still take you and your vehicle.\n\u2022 Cars, planes and helicopters have no drive while they float or are under water.\n\u2022 A flood leaves mud and litter behind, and it gets cleaned up over time.\n\u2022 A boat left hanging in the air with nobody near is put back or set down.\n\u2022 Known limits: you can't climb out while holding something, and if you drown very deep, coming back can take over a minute.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
           "version": "0.2.0"
-        },
-        {
-          "text": "\u2022 Needs ModdingToolkit 0.5.0. CWAN updates it for you.\n\u2022 Plays better beside other mods. A tornado tells them what it is carrying, so they can leave it alone, and it leaves alone what another mod is holding.\n\u2022 A tornado that is still forming takes low planes again.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
-          "version": "0.1.2"
         }
       ],
       "icon": "Disasters/icon-1fd86700ba9f.png",
       "screenshots": [
-        "Disasters/709a0ffbad1f.jpg",
-        "Disasters/8a22acdf77fe.jpg",
-        "Disasters/a0854aacedbb.jpg",
-        "Disasters/d6f03c5870d8.jpg",
-        "Disasters/6f986225443f.jpg"
+        "Disasters/12b2fd9b9f28.jpg",
+        "Disasters/19021f027881.jpg",
+        "Disasters/1e41933c0aab.jpg",
+        "Disasters/25f9febd961a.jpg",
+        "Disasters/b629fc85a244.jpg"
       ]
     },
     "EasyButtons": {
@@ -202,6 +202,13 @@
           "text": "Needs ModdingToolkit 0.4.10. Game 1.2, both exes (Steam and Crossplay).\n\u2022 Custom games only: every rule and action applies in an online game started from the toolkit's \"Custom Multiplayer Game\" window (Custom Game on the World page), whose Host Tools section sets max players and friends only. The game's own Host button stays vanilla. [Dev] TreatEveryHostAsCustom is for tests.\n\u2022 The Server window (F8, or from the Tab menu's Server page): settings, players, bans, announce, world, rules and log as tabs.\n\u2022 Lobby name: the name in the game's server browser (the Steam lobby's lobbyname, the Crossplay session's SERVER_NAME), set in the Custom Game window or while hosting.\n\u2022 Max players 2 to 16 (default 8), split-screen players included. It changes the running lobby too; lowering it below the player count closes joins and drops nobody. The arcade keeps the game's 4. The Custom Game window says that walls past 2000 m need every player to have Playable Area Expansion.\n\u2022 Close joins, friends only, and the player count, on a \"Server\" entry in the Tab menu (the host's first player).\n\u2022 Close joins and the live cap now apply to split-screen guests joining from PCs already in the game; a refused guest's PC gets a banner.\n\u2026",
           "version": "0.1.0"
         }
+      ],
+      "screenshots": [
+        "HostTools/61c728d38fb5.jpg",
+        "HostTools/6a446347d937.jpg",
+        "HostTools/bcaeefe77907.jpg",
+        "HostTools/eca56a04c928.jpg",
+        "HostTools/aa3573549655.jpg"
       ]
     },
     "LostAndFound": {
