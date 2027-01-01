@@ -233,6 +233,33 @@
         "HostTools/aa3573549655.jpg"
       ]
     },
+    "HostTools-IL2CPP": {
+      "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.6.0. WobblyScript is optional.\n\u2022 The default announcement is now \"Welcome to the game.\" If you already have a settings file, it keeps the message it has.\n\u2022 Script calls are one module, hosttools, instead of four. They need WobblyScript 1.2.0 or newer. With an older one Host Tools works as before, without script calls, and its window says so. Packs written for 0.3.0 need an update (see below).\n\u2022 Without the host's permission, a kick or ban by a script answers \"not allowed\". The pack itself runs.\n\u2022 A pack's limits on kicks and bans now hold for the whole hosted game. Before, they started again in each world.\nChanged or removed script calls\n\u2022 The reasons a call gives are now phrases that a script can show to a player: not the host, not a custom game, player left, the host, a staff member, already leaving, no platform id, already banned, not available right now, too soon and the game didn't do it (before: not_host, not_custom_game, no_player, host, staff, leaving, no_platform_id, already_banned, unavailable, rate and failed).\n\u2022 hosttools.info.version is gone. A pack's manifest says which version it uses.\n\u2022 hosttools.info.active is now hosttools.is_active, a value without brackets.\n\u2022 hosttools.info.max_players is now hosttools.max_players, a value without brackets.\n\u2022 hosttools.info.is_staff is now hosttools.is_staff.\n\u2022 hosttools.info.is_guest is now hosttools.is_guest.\n\u2026",
+          "version": "0.4.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.6.0. WobblyScript is optional.\n\u2022 Script calls: with WobblyScript 1.0 or a later 1.x installed, script packs get four modules, hosttools.info, hosttools.emotes, hosttools.kick and hosttools.ban. They are listed in docs/script-calls.md. Neither mod needs the other.\n\u2022 Kick and ban by a script need the host's permission for that pack, never touch the host's PC or staff, are limited per pack, write an audit line and show the host a banner.\n\u2022 A script can see which emote a player used, also a player without mods.\n\u2022 Api.PlayerKicked now also fires for a kick another mod makes through ModPlayer.Disconnect.",
+          "version": "0.3.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.6.0. Game 1.2: the Steam exe, the Crossplay exe and PC Game Pass.\n\u2022 PC Game Pass build (HostTools-IL2CPP zip), so a Game Pass player can host. Each PC is listed with its Epic ID. The README has what works there.\n\u2022 On a Game Pass host, kicking only one split-screen guest isn't possible yet (Api.Result.Unavailable): kick the whole PC. The weather lock there puts the locked weather back within about half a second.\n\u2022 The host's own PC shows its platform ID in the players list.\n\u2022 bans.json from 0.1.0 is read as it is; an IPv6 ban's scope is dropped and saved so with the next change.\n\u2022 Any listed ban can be unbanned, also one whose ID isn't valid.\n\u2022 Api.Ban, Unban and IsBanned by ID check the ID's shape.\n\u2022 The travel rule and the phone box run on the toolkit's RPC rules.\n\u2022 Friends only holds from the moment the lobby is made; before, it could be listed as public briefly.\n\u2022 Closing joins no longer carries over to the next lobby when you host again right after leaving.\nKnown problems:\n\u2022 The game can crash if the host loses its connection to Epic while hosting online (Crossplay and PC Game Pass). It's a bug in the game and happens without mods too. Changing the join setting, player limit or lobby name while the connection is down makes it more likely.\n\u2026",
+          "version": "0.2.0"
+        },
+        {
+          "text": "Needs ModdingToolkit 0.4.10. Game 1.2, both exes (Steam and Crossplay).\n\u2022 Custom games only: every rule and action applies in an online game started from the toolkit's \"Custom Multiplayer Game\" window (Custom Game on the World page), whose Host Tools section sets max players and friends only. The game's own Host button stays vanilla. [Dev] TreatEveryHostAsCustom is for tests.\n\u2022 The Server window (F8, or from the Tab menu's Server page): settings, players, bans, announce, world, rules and log as tabs.\n\u2022 Lobby name: the name in the game's server browser (the Steam lobby's lobbyname, the Crossplay session's SERVER_NAME), set in the Custom Game window or while hosting.\n\u2022 Max players 2 to 16 (default 8), split-screen players included. It changes the running lobby too; lowering it below the player count closes joins and drops nobody. The arcade keeps the game's 4. The Custom Game window says that walls past 2000 m need every player to have Playable Area Expansion.\n\u2022 Close joins, friends only, and the player count, on a \"Server\" entry in the Tab menu (the host's first player).\n\u2022 Close joins and the live cap now apply to split-screen guests joining from PCs already in the game; a refused guest's PC gets a banner.\n\u2026",
+          "version": "0.1.0"
+        }
+      ],
+      "screenshots": [
+        "HostTools-IL2CPP/61c728d38fb5.jpg",
+        "HostTools-IL2CPP/6a446347d937.jpg",
+        "HostTools-IL2CPP/bcaeefe77907.jpg",
+        "HostTools-IL2CPP/eca56a04c928.jpg",
+        "HostTools-IL2CPP/aa3573549655.jpg"
+      ]
+    },
     "LostAndFound": {
       "changes": [
         {
