@@ -209,6 +209,10 @@
     "HostTools": {
       "changes": [
         {
+          "text": "Needs ModdingToolkit 0.6.0. WobblyScript is optional.\n\u2022 The default announcement is now \"Welcome to the game.\" If you already have a settings file, it keeps the message it has.\n\u2022 Script calls are one module, hosttools, instead of four. They need WobblyScript 1.2.0 or newer. With an older one Host Tools works as before, without script calls, and its window says so. Packs written for 0.3.0 need an update (see below).\n\u2022 Without the host's permission, a kick or ban by a script answers \"not allowed\". The pack itself runs.\n\u2022 A pack's limits on kicks and bans now hold for the whole hosted game. Before, they started again in each world.\nChanged or removed script calls\n\u2022 The reasons a call gives are now phrases that a script can show to a player: not the host, not a custom game, player left, the host, a staff member, already leaving, no platform id, already banned, not available right now, too soon and the game didn't do it (before: not_host, not_custom_game, no_player, host, staff, leaving, no_platform_id, already_banned, unavailable, rate and failed).\n\u2022 hosttools.info.version is gone. A pack's manifest says which version it uses.\n\u2022 hosttools.info.active is now hosttools.is_active, a value without brackets.\n\u2022 hosttools.info.max_players is now hosttools.max_players, a value without brackets.\n\u2022 hosttools.info.is_staff is now hosttools.is_staff.\n\u2022 hosttools.info.is_guest is now hosttools.is_guest.\n\u2026",
+          "version": "0.4.0"
+        },
+        {
           "text": "Needs ModdingToolkit 0.6.0. WobblyScript is optional.\n\u2022 Script calls: with WobblyScript 1.0 or a later 1.x installed, script packs get four modules, hosttools.info, hosttools.emotes, hosttools.kick and hosttools.ban. They are listed in docs/script-calls.md. Neither mod needs the other.\n\u2022 Kick and ban by a script need the host's permission for that pack, never touch the host's PC or staff, are limited per pack, write an audit line and show the host a banner.\n\u2022 A script can see which emote a player used, also a player without mods.\n\u2022 Api.PlayerKicked now also fires for a kick another mod makes through ModPlayer.Disconnect.",
           "version": "0.3.0"
         },
@@ -433,6 +437,10 @@
     "WobblyScript": {
       "changes": [
         {
+          "text": "Needs BepInEx and ModdingToolkit 0.7.2 or newer. Packs written for 1.0 or 1.1 don't run any more. The reason is shown, and you can untick the pack. Look for a newer version of it. Tag and Vote Kick come with WobblyScript and are up to date.\nNew for hosts\n\u2022 A mistake in a script no longer turns the whole pack off. A timer or event function that fails 5 times in a row is stopped, and the feed says so.\n\u2022 The hour and weather that a game mode sets go back by themselves when the mode ends.\n\u2022 Packs can save values with your world. ws data <pack> in the console shows them. reset and prune <days> remove them and keep a copy of the file first, and copy-to <new id> copies them to another pack id. A change needs confirm at the end of the line.\n\u2022 Settings can be sliders.\n\u2022 players.control now covers more: moving, holding and respawning players, putting them in vehicles and changing their view. You are asked again, also if you said yes in 1.1. Your yes for spawning stays.\n\u2022 A new permission lets a pack start and end game modes, also those of other packs.\n\u2022 Vote Kick needs Host Tools 0.4.0 or newer. Your settings and your tick for it stay.\n\u2022 A joined player whose command runs into a Lua error is no longer locked out for it.\nNew for script writers\n\u2022 Events are connected with :connect(fn) or :once(fn). players.joined also runs for those who are already there. Players, areas and spawned things have events of their own.\n\u2026",
+          "version": "1.2.0"
+        },
+        {
           "text": "Fixed: in the Steam version on Windows, the game could freeze for two to three seconds while script packs were loading.",
           "version": "1.1.1"
         },
@@ -459,6 +467,10 @@
     },
     "WobblyScript-IL2CPP": {
       "changes": [
+        {
+          "text": "Needs BepInEx and ModdingToolkit 0.7.2 or newer. Packs written for 1.0 or 1.1 don't run any more. The reason is shown, and you can untick the pack. Look for a newer version of it. Tag and Vote Kick come with WobblyScript and are up to date.\nNew for hosts\n\u2022 A mistake in a script no longer turns the whole pack off. A timer or event function that fails 5 times in a row is stopped, and the feed says so.\n\u2022 The hour and weather that a game mode sets go back by themselves when the mode ends.\n\u2022 Packs can save values with your world. ws data <pack> in the console shows them. reset and prune <days> remove them and keep a copy of the file first, and copy-to <new id> copies them to another pack id. A change needs confirm at the end of the line.\n\u2022 Settings can be sliders.\n\u2022 players.control now covers more: moving, holding and respawning players, putting them in vehicles and changing their view. You are asked again, also if you said yes in 1.1. Your yes for spawning stays.\n\u2022 A new permission lets a pack start and end game modes, also those of other packs.\n\u2022 Vote Kick needs Host Tools 0.4.0 or newer. Your settings and your tick for it stay.\n\u2022 A joined player whose command runs into a Lua error is no longer locked out for it.\nNew for script writers\n\u2022 Events are connected with :connect(fn) or :once(fn). players.joined also runs for those who are already there. Players, areas and spawned things have events of their own.\n\u2026",
+          "version": "1.2.0"
+        },
         {
           "text": "Fixed: in the Steam version on Windows, the game could freeze for two to three seconds while script packs were loading.",
           "version": "1.1.1"
