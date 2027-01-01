@@ -170,6 +170,36 @@
         "EasyButtons/919a91fb53e9.jpg"
       ]
     },
+    "EasyButtons-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Open and close a vehicle's door or back while driving: press C (D-pad Left on a controller), the same key as in Helicopter Doors. The game shows the hint beside the other driving controls. It works in every vehicle with a red door button, and on the tractor's trailer from the tractor.\n\u2022 In the flying car and the space ships with a door button it's V (D-pad Down), because the game uses C there for flying and landing gear.\n\u2022 Settings, under Mods > All worlds > Easy Buttons: how close you have to be to press a button (0.6 to 3 m, 1.2 m as before), and a switch for the door key.",
+          "version": "1.2.0"
+        },
+        {
+          "text": "\u2022 The F prompt shows from further away (1.2 m instead of 0.8 m). Next to a car's button, move a bit further to the side to get into the car.",
+          "version": "1.1.1"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later. On the host, a guest's press is now checked through the toolkit's RPC guard (ModRpc) instead of a patch on the game's handler; it works the same.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 The F prompt shows from further away (0.8 m instead of 0.6 m), so you don't have to bump into the button first. Next to a car's button, take a full step to the side to get into the car.",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 Stand at a red button and press F (Y on a controller) to press it, instead of grabbing it with your arms. The button F would press gets a yellow outline, in the same colour as a selected button in the game's menus, and the game's own \"Interact\" prompt shows. No settings: it's on whenever it's installed.\n\u2022 Right at a car's red button, F presses the button. Take one step to the side and F gets into the car as normal. No outline means F won't press it.\n\u2022 Works for every split-screen player, each with their own outline. Each button keeps the game's 2-second wait between presses, and buttons a mission has switched off can't be pressed.\n\u2022 Online, guests can use F too. If the host has the mod as well, the host checks each press like a grab. Not tested on two PCs yet.\n\u2022 Needs ModdingToolkit 0.4.2 or later. For game 0.9.6.5 to 1.2.",
+          "version": "1.0.0"
+        }
+      ],
+      "icon": "EasyButtons-IL2CPP/icon-c0a0fe1ced95.png",
+      "screenshots": [
+        "EasyButtons-IL2CPP/272132e30246.jpg",
+        "EasyButtons-IL2CPP/15c0000b40fa.jpg",
+        "EasyButtons-IL2CPP/919a91fb53e9.jpg"
+      ]
+    },
     "GraphicsOverhaul": {
       "changes": [
         {
@@ -407,6 +437,33 @@
         "MultipleHouses/347e0af734f9.jpg"
       ]
     },
+    "MultipleHouses-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later.\n\u2022 The game's one-house check is now passed by setting the other houses aside while a house is added (they go back right after), instead of rewriting the game's code. The order of the list, the home and the limit work as before.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.5 or later. The notices (\"House limit reached\", \"New home\") are now shown by the toolkit, and the \"Make this my home\" button is made by it. They should look and work as before. If a notice can't be shown as a prompt, it appears in the player's feed instead.\n\u2022 Not retested online.",
+          "version": "1.0.2"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.0 or later. The toolkit now applies the mod's patches (all or nothing) and answers who has the mod online, instead of the mod's own code for both. Nothing should change in game: retested in single player by the automated in-game test; online play isn't tested yet.\n\u2022 On a game version where it switches itself off, the This world page says so in the toolkit's words, then \"Houses work as in the normal game.\"",
+          "version": "1.0.1"
+        },
+        {
+          "text": "\u2022 Each world gets a house limit, in pause > Mods > This world: 1 (the normal game), 2, 3, a fair share of each area's houses for 4, 3 or 2 players, or no limit. The limit counts per area, the island and Space separately, and a fair share is worked out per area: \"4 players (5/2)\" means 5 on the island and 2 in Space. Any number from 0 (no limit) to 100 from the console: config cwan.multiplehouses Houses.Limit <number> (-2 to -4 for the fair shares). Every world starts at 1.\n\u2022 At the limit, a short notice says how many houses you own and how many the world allows, instead of the game's offer to sell your newest house. You sell a particular house at its own sign. The notice (\"House limit reached\") is in English; its OK button uses the game's own text.\n\u2022 No money is taken for a house that can't be added.\n\u2022 Home is where you start when the world loads and where your pet sleeps. Buying another house keeps your home, unless you switch \"Make this my home\" to Yes on its sign. An owned house's sign has a \"Make this my home\" button when you own two or more houses there.\n\u2022 Online, the host's limit applies, and each player who wants extra houses needs the mod. A player without it stays at one house.\n\u2022 For game 1.0 to 1.2. On other versions the mod switches itself off and houses work as in the normal game.\n\u2022 Needs ModdingToolkit 0.3.0 or later.\n\u2026",
+          "version": "1.0.0"
+        }
+      ],
+      "icon": "MultipleHouses-IL2CPP/icon-895f8c37b64d.png",
+      "screenshots": [
+        "MultipleHouses-IL2CPP/fea777641a72.jpg",
+        "MultipleHouses-IL2CPP/73b91225a08e.jpg",
+        "MultipleHouses-IL2CPP/b228139ccb90.jpg",
+        "MultipleHouses-IL2CPP/347e0af734f9.jpg"
+      ]
+    },
     "PlayableAreaExpansion": {
       "changes": [
         {
@@ -437,6 +494,38 @@
         "PlayableAreaExpansion/ba3fd817b6c2.jpg",
         "PlayableAreaExpansion/8150830f2926.jpg",
         "PlayableAreaExpansion/ca0e1611d12f.jpg"
+      ]
+    },
+    "PlayableAreaExpansion-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later. Nothing changes in game on Steam.\n\u2022 Also builds for PC Game Pass (BepInEx 6, IL2CPP), from the same source. Not in the CWAN catalog for Game Pass yet.",
+          "version": "1.2.0"
+        },
+        {
+          "text": "\u2022 Online, the host's current border is sent to everyone who has the mod, so late joiners match it. When everyone connected has the mod and the area is large enough to need it, the network's position limit is widened to 12.5 km.",
+          "version": "1.1.2"
+        },
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.0 or later. The toolkit now applies the mod's two patches all or nothing, and the mod reads that instead of checking the patched method names itself. Nothing should change in game: retested in single player by the automated in-game test.",
+          "version": "1.1.1"
+        },
+        {
+          "text": "\u2022 Per world: the mod is off in every world until you switch it on in pause > Mods > This world. Two checkboxes (raise the ceiling, push the walls out) and the two sizes as steps, saved with the world. Apply asks you to confirm.\n\u2022 A bigger area applies at once. A smaller one applies the next time the world loads.\n\u2022 Players who join with the mod get the host's values (not tested yet).\n\u2022 The global settings in cwan.playableareaexpansion.cfg are gone. Worlds that had the bigger area with 1.0 are vanilla until you switch it on there.\n\u2022 Needs ModdingToolkit 0.3.0 or later.\n\u2022 Tested in single player by the automated in-game test on 1.0.0.3 (Steam build) and on 1.1.0.0 and 1.2.0.0 (Steam and Crossplay builds), with ModdingToolkit 0.3.0. The pause-menu page itself was not checked on screen.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 Raises the ceiling to 1500 m (vanilla 495) and moves the walls out to 3000 m from the island's centre (vanilla 1495). The border keeps the vanilla rules: a hard hit explodes planes and helicopters. The force field is refitted to the new border.\n\u2022 Keeps the border's colliders switched on. The game switches them on only near the old edge, which would have let planes through the moved walls.\n\u2022 Past the island's edge (1500 m): a seabed at the visible sand's height (y -19), colliders on the three ships out there, and no more vehicles freezing in mid-air or despawning.\n\u2022 Settings in BepInEx/config/cwan.playableareaexpansion.cfg: Enabled, CeilingHeight, WallDistance.\n\u2022 For game 1.0 to 1.2. Tested in single player by an automated in-game test on 1.0.0.3 (Steam build only; it has no other) and on 1.1.0.0 and 1.2.0.0 (Steam and Crossplay builds). Not for 0.9.x, where the force field can't be moved.",
+          "version": "1.0.0"
+        }
+      ],
+      "icon": "PlayableAreaExpansion-IL2CPP/icon-6ed6234c5d52.png",
+      "screenshots": [
+        "PlayableAreaExpansion-IL2CPP/f94955211f05.jpg",
+        "PlayableAreaExpansion-IL2CPP/b023f1f1f06c.jpg",
+        "PlayableAreaExpansion-IL2CPP/ba3fd817b6c2.jpg",
+        "PlayableAreaExpansion-IL2CPP/8150830f2926.jpg",
+        "PlayableAreaExpansion-IL2CPP/ca0e1611d12f.jpg"
       ]
     },
     "VehicleHandling": {
