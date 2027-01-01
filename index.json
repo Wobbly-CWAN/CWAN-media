@@ -225,6 +225,7 @@
           "version": "0.1.0"
         }
       ],
+      "icon": "HostTools/icon-80f0756a0184.png",
       "screenshots": [
         "HostTools/61c728d38fb5.jpg",
         "HostTools/6a446347d937.jpg",
@@ -252,6 +253,7 @@
           "version": "0.1.0"
         }
       ],
+      "icon": "HostTools-IL2CPP/icon-80f0756a0184.png",
       "screenshots": [
         "HostTools-IL2CPP/61c728d38fb5.jpg",
         "HostTools-IL2CPP/6a446347d937.jpg",
