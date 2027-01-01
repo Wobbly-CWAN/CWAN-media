@@ -140,6 +140,38 @@
         "Disasters/b629fc85a244.jpg"
       ]
     },
+    "Disasters-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 New: the power plant meltdown. Summon it from the menu, in three sizes. The plant sounds its alarm from its own speakers, and the alarm carries across town. It never comes by itself.\n\u2022 New: the plant really erupts. Its chimneys clog, swell and shiver, then blow like a volcano: fountains of glowing green goo, thick green smoke, goo running down the cooling towers, and a shaking ground near the plant.\n\u2022 New: goo all over the island, thickest at the plant and thinner farther away. It runs together into big blobs on roads and roofs and drips down walls. Green vapour rises from it and a green fog hangs about.\n\u2022 New: a ring on the ground shows where a big blob is about to land, so you can run.\n\u2022 New: the goo turns you and your car green. Run into it and you slip, drive into it and you slide and leave more behind.\n\u2022 New: clean it up with green mops or a fire engine's hose. A small bar shows how far the clean-up is. The goo dries up in about 7 to 8 minutes on its own, and faster with your help.\n\u2022 New: the power plant has its own green fire engines, \"as if it knew this would happen\". They turn up once the chimneys have blown. One drives up to wherever you are, and more crews get to work where goo has landed with mops and hoses, most of them near the plant.\n\u2022 New: the goo has its own sounds. It splats, splashes, squelches under your feet, and quietly pops around you. New fine-tuning: goosound, how loud they are.\n\u2026",
+          "version": "0.4.0"
+        },
+        {
+          "text": "\u2022 Fixed: helicopters lost their rotor when they only touched the sea or a flood's shallows, and could not take off again. Now the water has to be above the middle of the helicopter.\n\u2022 Where Disasters is off for the world, its rule that water stops engines is off too.",
+          "version": "0.3.2"
+        },
+        {
+          "text": "\u2022 Fixed: the city tunnel looked flooded in a storm and after a flood, and cars lost their engine in it.\n\u2022 Tsunamis run about two and a half times as fast. On foot you can't outrun the wave any more, in a car you might. Go when the sirens sound: once it is at the shore it's mostly too late.\n\u2022 Tsunamis come from the south, the east or the west, and each one runs a bit slower or faster. The warning says where it comes from.\n\u2022 New fine-tuning: tsunamisea and tsunamiland, the wave's speed.\n\u2022 Tsunamis roll boats over when they are hit side-on. Whoever is in one that turns over ends up in the water.\n\u2022 Big ships heel and stay up.\n\u2022 Swimmers at sea are no longer thrown out of a tsunami's crest.\n\u2022 A strong current sweeps everything along: out toward the wave before it arrives, inland with it, and back as the water drains.\n\u2022 Bumper boats and pool toys float up when a flood covers their pool. The bumper boats go back into it afterwards.\n\u2022 New fine-tuning: tsunamiroll and tsunamicurrent.",
+          "version": "0.3.1"
+        },
+        {
+          "text": "\u2022 New: tsunamis. Start one from the Disasters menu, in three sizes: Beach (small), City (medium) or Farm (big).\n\u2022 The sirens sound and the sea pulls back. Then one giant breaking wave comes in and turns into a flood. Time to run!\n\u2022 The wave knocks you down and sweeps you off. You can't drown until the water has got as far as it goes.\n\u2022 Boats ride the wave, and can flip.\n\u2022 Known limits: tsunamis don't come by themselves yet, and the wave has no sound of its own yet. A Farm (big) one can't be outrun from everywhere.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
+          "version": "0.3.0"
+        },
+        {
+          "text": "\u2022 New: floods. Choose how high: the beach, the city, the farm, or Mountain (huge), which leaves little more than the snow village dry. Your world is backed up first, as before a tornado.\n\u2022 New: a storm sea. Rain and storms raise big waves that run over flooded land, and boats climb, roll and can tip over.\n\u2022 People swim in the waves, and can climb aboard boats and out onto ledges.\n\u2022 Each summon button now opens a page of choices: how high or how big, how many, how long.\n\u2022 One new setting says how often disasters come, and a slider each says how likely each one is.\n\u2022 Floods can now come by themselves. Tornados come less often by default (your old choice is carried over), and a supertornado comes alone.\n\u2022 With the Cheats Menu's No knockouts on, tornados still take you and your vehicle.\n\u2022 Cars, planes and helicopters have no drive while they float or are under water.\n\u2022 A flood leaves mud and litter behind, and it gets cleaned up over time.\n\u2022 A boat left hanging in the air with nobody near is put back or set down.\n\u2022 Known limits: you can't climb out while holding something, and if you drown very deep, coming back can take over a minute.\nGame versions: 1.2, 1.1, 1.0 and 0.9.6.5.",
+          "version": "0.2.0"
+        }
+      ],
+      "icon": "Disasters-IL2CPP/icon-1fd86700ba9f.png",
+      "screenshots": [
+        "Disasters-IL2CPP/12b2fd9b9f28.jpg",
+        "Disasters-IL2CPP/19021f027881.jpg",
+        "Disasters-IL2CPP/1e41933c0aab.jpg",
+        "Disasters-IL2CPP/25f9febd961a.jpg",
+        "Disasters-IL2CPP/b629fc85a244.jpg"
+      ]
+    },
     "EasyButtons": {
       "changes": [
         {
