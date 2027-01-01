@@ -524,6 +524,24 @@
         "WobblyScript-IL2CPP/6c353c7b8201.jpg",
         "WobblyScript-IL2CPP/6ce76a084bd2.jpg"
       ]
+    },
+    "WobblyScript-Utilities": {
+      "changes": [
+        {
+          "text": "Needs BepInEx, ModdingToolkit 0.7.2 and WobblyScript 1.2.0, on game version 1.2 (Steam or PC Game Pass). Only the host needs it.\n\u2022 The module utilities for script packs, with utilities.podium: the best three players of a round stand on blocks, with their points on boards behind them, and every camera looks at the scene. Players without mods see all of it. The call is listed in docs/script-calls.md.\n\u2022 utilities.vote: players vote on two to four choices by walking to a coloured board. Players without mods can vote too. A board whose place is blocked is tried again for 3 s before its choice is left out.",
+          "version": "0.1.0"
+        }
+      ],
+      "icon": "WobblyScript-Utilities/icon-24c48dc6ed1a.png"
+    },
+    "WobblyScript-Utilities-IL2CPP": {
+      "changes": [
+        {
+          "text": "Needs BepInEx, ModdingToolkit 0.7.2 and WobblyScript 1.2.0, on game version 1.2 (Steam or PC Game Pass). Only the host needs it.\n\u2022 The module utilities for script packs, with utilities.podium: the best three players of a round stand on blocks, with their points on boards behind them, and every camera looks at the scene. Players without mods see all of it. The call is listed in docs/script-calls.md.\n\u2022 utilities.vote: players vote on two to four choices by walking to a coloured board. Players without mods can vote too. A board whose place is blocked is tried again for 3 s before its choice is left out.",
+          "version": "0.1.0"
+        }
+      ],
+      "icon": "WobblyScript-Utilities-IL2CPP/icon-24c48dc6ed1a.png"
     }
   },
   "spec": 1
