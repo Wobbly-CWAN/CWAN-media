@@ -250,6 +250,43 @@
         "EasyButtons-IL2CPP/919a91fb53e9.jpg"
       ]
     },
+    "GameMode-Football": {
+      "icon": "GameMode-Football/icon-9eb53eb55f61.png",
+      "screenshots": [
+        "GameMode-Football/57c62d1d7115.jpg"
+      ]
+    },
+    "GameMode-HideAndSeek": {
+      "icon": "GameMode-HideAndSeek/icon-8b5a65b1b405.png",
+      "screenshots": [
+        "GameMode-HideAndSeek/36055041c6dc.jpg",
+        "GameMode-HideAndSeek/b31d5693773d.jpg",
+        "GameMode-HideAndSeek/211b44d4bdae.jpg"
+      ]
+    },
+    "GameMode-Race": {
+      "icon": "GameMode-Race/icon-8d33d44bedc4.png",
+      "screenshots": [
+        "GameMode-Race/e039ea9b40d8.jpg",
+        "GameMode-Race/f3c914e7d7c8.jpg",
+        "GameMode-Race/6dd3e27fe895.jpg"
+      ]
+    },
+    "GameMode-Roleplaying": {
+      "icon": "GameMode-Roleplaying/icon-3c0156501c44.png",
+      "screenshots": [
+        "GameMode-Roleplaying/3ad4a594a0f5.jpg",
+        "GameMode-Roleplaying/8694689607fa.jpg"
+      ]
+    },
+    "GameMode-Tag": {
+      "icon": "GameMode-Tag/icon-c7c8e8a4791a.png",
+      "screenshots": [
+        "GameMode-Tag/42eb2ea50896.jpg",
+        "GameMode-Tag/8bebe6f85a01.jpg",
+        "GameMode-Tag/1b99c337506a.jpg"
+      ]
+    },
     "GraphicsOverhaul": {
       "changes": [
         {
@@ -658,6 +695,13 @@
         "PlayableAreaExpansion-IL2CPP/ca0e1611d12f.jpg"
       ]
     },
+    "ServerScript-GameManager": {
+      "icon": "ServerScript-GameManager/icon-ba08d8159fc0.png",
+      "screenshots": [
+        "ServerScript-GameManager/ab4de045646b.jpg",
+        "ServerScript-GameManager/3582c43d8404.jpg"
+      ]
+    },
     "VehicleHandling": {
       "changes": [
         {
@@ -747,10 +791,10 @@
       ],
       "icon": "WobblyScript/icon-2e03f33288c8.png",
       "screenshots": [
-        "WobblyScript/b94e1fb253d2.jpg",
-        "WobblyScript/ffb404633873.jpg",
-        "WobblyScript/6c353c7b8201.jpg",
-        "WobblyScript/6ce76a084bd2.jpg"
+        "WobblyScript/ab4de045646b.jpg",
+        "WobblyScript/42eb2ea50896.jpg",
+        "WobblyScript/57c62d1d7115.jpg",
+        "WobblyScript/6dd3e27fe895.jpg"
       ]
     },
     "WobblyScript-IL2CPP": {
@@ -778,10 +822,10 @@
       ],
       "icon": "WobblyScript-IL2CPP/icon-2e03f33288c8.png",
       "screenshots": [
-        "WobblyScript-IL2CPP/b94e1fb253d2.jpg",
-        "WobblyScript-IL2CPP/ffb404633873.jpg",
-        "WobblyScript-IL2CPP/6c353c7b8201.jpg",
-        "WobblyScript-IL2CPP/6ce76a084bd2.jpg"
+        "WobblyScript-IL2CPP/ab4de045646b.jpg",
+        "WobblyScript-IL2CPP/42eb2ea50896.jpg",
+        "WobblyScript-IL2CPP/57c62d1d7115.jpg",
+        "WobblyScript-IL2CPP/6dd3e27fe895.jpg"
       ]
     },
     "WobblyScript-Utilities": {
@@ -795,7 +839,11 @@
           "version": "0.1.0"
         }
       ],
-      "icon": "WobblyScript-Utilities/icon-24c48dc6ed1a.png"
+      "icon": "WobblyScript-Utilities/icon-24c48dc6ed1a.png",
+      "screenshots": [
+        "WobblyScript-Utilities/05d56f66d99d.jpg",
+        "WobblyScript-Utilities/7c25738dc1ef.jpg"
+      ]
     },
     "WobblyScript-Utilities-IL2CPP": {
       "changes": [
@@ -808,7 +856,11 @@
           "version": "0.1.0"
         }
       ],
-      "icon": "WobblyScript-Utilities-IL2CPP/icon-24c48dc6ed1a.png"
+      "icon": "WobblyScript-Utilities-IL2CPP/icon-24c48dc6ed1a.png",
+      "screenshots": [
+        "WobblyScript-Utilities-IL2CPP/05d56f66d99d.jpg",
+        "WobblyScript-Utilities-IL2CPP/7c25738dc1ef.jpg"
+      ]
     }
   },
   "spec": 1
