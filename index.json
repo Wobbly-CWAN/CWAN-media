@@ -280,6 +280,26 @@
         "HelicopterDoors/783495d71959.jpg"
       ]
     },
+    "HelicopterDoors-IL2CPP": {
+      "changes": [
+        {
+          "text": "\u2022 Needs ModdingToolkit 0.4.8 or later.\n\u2022 The button art is now waited for each frame instead of through a load callback, and the helicopter's events are subscribed through the toolkit. Nothing should change in game.\n\u2022 Supports PC Game Pass as well as Steam. Playing online with somebody on PC Game Pass hasn't been tried yet.",
+          "version": "1.1.0"
+        },
+        {
+          "text": "\u2022 First release. The cargo and rescue helicopters get a sliding side door that closes with a collider. Open and close it with the red buttons inside and outside (F, Y on a controller, or grab), or with C (D-pad Left) from the pilot's seat.\n\u2022 Online: everyone in the game needs the mod. The host runs the door; late joiners see its current state.\n\u2022 Game 1.1 and 1.2 only. Off on older builds.",
+          "version": "1.0.0"
+        }
+      ],
+      "icon": "HelicopterDoors-IL2CPP/icon-aa84218c57b6.png",
+      "screenshots": [
+        "HelicopterDoors-IL2CPP/109c14124aae.jpg",
+        "HelicopterDoors-IL2CPP/f10b250f61ee.jpg",
+        "HelicopterDoors-IL2CPP/8762048dc180.jpg",
+        "HelicopterDoors-IL2CPP/5e9617c5c3d7.jpg",
+        "HelicopterDoors-IL2CPP/783495d71959.jpg"
+      ]
+    },
     "HostTools": {
       "changes": [
         {
