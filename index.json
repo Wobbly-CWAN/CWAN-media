@@ -3,6 +3,10 @@
     "BuildMode": {
       "changes": [
         {
+          "text": "Needs ModdingToolkit 0.10.1 and Map Overlay 0.6.0.\n\u2022 Added: 24 moving obstacles and a speed pad from the arcade's Wobble Run, such as hammers, turning discs and beach ball cannons. They move for everybody, vanilla players too, as soon as they're put down.\n\u2022 Added: Save this world as a map, in Settings, Your changes. What you built on the island becomes a map file of its own, for the Map Editor to open. Your world stays as it is. Playing maps in Tag, Race, Football and Hide and seek needs WobblyScript 1.3.0 and new game packs, which come later.\n\u2022 Added: while a script has loaded a map, Build Mode says so, with the map's name, when you can't build.\n\u2022 Changed: Build Mode is closed while a game mode of WobblyScript 1.3.0 or later runs. If one starts while you build, what's in your hand goes back and a typed name is kept.\n\u2022 Changed: a name you're typing is kept when you press another button in the Change window.",
+          "version": "0.6.0"
+        },
+        {
           "text": "Needs ModdingToolkit 0.7.2 and Map Overlay 0.5.0.\n\u2022 Added: two more looks for a marker in play. Column is the game's column of light, in green, yellow, red or chequered. Race ring is the game's green ring. Everybody sees them, vanilla players too.\n\u2022 Their size is fixed, and only the marker's own area counts. The Change window says so when the two don't fit.\n\u2022 A world with them opens in 0.4.0, which shows a beam or a ring on the host's PC instead.",
           "version": "0.5.0"
         },
@@ -17,10 +21,6 @@
         {
           "text": "Needs ModdingToolkit 0.7.0 and Map Overlay 0.2.0.\n\u2022 Point at a button to see what it's connected to. Link in its Change window connects it to more doors and lamps, or takes one off.\n\u2022 Copy what you point at with the middle mouse button or R (RB). The copy is turned as the original.\n\u2022 Z (LB) with empty hands gives you the last thing you had in your hand again.\n\u2022 Ctrl + wheel (D-pad up, down) lifts or lowers a wall, window, doorway, fence, stairs, steps or ramp that is in its place, 10 cm at a time.\n\u2022 A part goes to the first place you look through, a near miss counting, and no longer to one far behind it. The wheel goes on to the places behind.\n\u2022 Steps and ramps go anywhere, and snap to a house's entrance.\n\u2022 One roof in the Build window.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 You only see a spawn point while building.\n\u2022 Fine tuning: Q and E move a thing down and up (they did nothing on a keyboard) and turn it in rotation. The wheel turns one degree a notch, and a tenth with Shift.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.",
           "version": "0.2.0"
-        },
-        {
-          "text": "First release of Build Mode. Needs ModdingToolkit 0.7.0 and Map Overlay 0.1.0. Game 1.2.\n\u2022 Fly around the island and build with walls, floors and roofs.\n\u2022 Add things from a window with pictures: furniture, lamps, doors, gates, decoration, vehicles and more.\n\u2022 Move, turn, colour and delete things, also much of what was already there.\n\u2022 Buttons and levers that open doors and switch lamps.\n\u2022 Undo and redo, and a list of your changes.\n\u2022 Keyboard and mouse, or gamepad.\nKnown limits: early version; your own local games only; slow on weak PCs; not tried yet with a real gamepad; a free-standing wall can't be swapped for a window.",
-          "version": "0.1.0"
         }
       ],
       "icon": "BuildMode/icon-eef557632d63.png",
@@ -34,6 +34,10 @@
     "BuildMode-IL2CPP": {
       "changes": [
         {
+          "text": "Needs ModdingToolkit 0.10.1 and Map Overlay 0.6.0.\n\u2022 Added: 24 moving obstacles and a speed pad from the arcade's Wobble Run, such as hammers, turning discs and beach ball cannons. They move for everybody, vanilla players too, as soon as they're put down.\n\u2022 Added: Save this world as a map, in Settings, Your changes. What you built on the island becomes a map file of its own, for the Map Editor to open. Your world stays as it is. Playing maps in Tag, Race, Football and Hide and seek needs WobblyScript 1.3.0 and new game packs, which come later.\n\u2022 Added: while a script has loaded a map, Build Mode says so, with the map's name, when you can't build.\n\u2022 Changed: Build Mode is closed while a game mode of WobblyScript 1.3.0 or later runs. If one starts while you build, what's in your hand goes back and a typed name is kept.\n\u2022 Changed: a name you're typing is kept when you press another button in the Change window.",
+          "version": "0.6.0"
+        },
+        {
           "text": "Needs ModdingToolkit 0.7.2 and Map Overlay 0.5.0.\n\u2022 Added: two more looks for a marker in play. Column is the game's column of light, in green, yellow, red or chequered. Race ring is the game's green ring. Everybody sees them, vanilla players too.\n\u2022 Their size is fixed, and only the marker's own area counts. The Change window says so when the two don't fit.\n\u2022 A world with them opens in 0.4.0, which shows a beam or a ring on the host's PC instead.",
           "version": "0.5.0"
         },
@@ -48,10 +52,6 @@
         {
           "text": "Needs ModdingToolkit 0.7.0 and Map Overlay 0.2.0.\n\u2022 Point at a button to see what it's connected to. Link in its Change window connects it to more doors and lamps, or takes one off.\n\u2022 Copy what you point at with the middle mouse button or R (RB). The copy is turned as the original.\n\u2022 Z (LB) with empty hands gives you the last thing you had in your hand again.\n\u2022 Ctrl + wheel (D-pad up, down) lifts or lowers a wall, window, doorway, fence, stairs, steps or ramp that is in its place, 10 cm at a time.\n\u2022 A part goes to the first place you look through, a near miss counting, and no longer to one far behind it. The wheel goes on to the places behind.\n\u2022 Steps and ramps go anywhere, and snap to a house's entrance.\n\u2022 One roof in the Build window.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 You only see a spawn point while building.\n\u2022 Fine tuning: Q and E move a thing down and up (they did nothing on a keyboard) and turn it in rotation. The wheel turns one degree a notch, and a tenth with Shift.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.",
           "version": "0.2.0"
-        },
-        {
-          "text": "First release of Build Mode. Needs ModdingToolkit 0.7.0 and Map Overlay 0.1.0. Game 1.2.\n\u2022 Fly around the island and build with walls, floors and roofs.\n\u2022 Add things from a window with pictures: furniture, lamps, doors, gates, decoration, vehicles and more.\n\u2022 Move, turn, colour and delete things, also much of what was already there.\n\u2022 Buttons and levers that open doors and switch lamps.\n\u2022 Undo and redo, and a list of your changes.\n\u2022 Keyboard and mouse, or gamepad.\nKnown limits: early version; your own local games only; slow on weak PCs; not tried yet with a real gamepad; a free-standing wall can't be swapped for a window.",
-          "version": "0.1.0"
         }
       ],
       "icon": "BuildMode-IL2CPP/icon-eef557632d63.png",
@@ -410,8 +410,44 @@
         "LostAndFound-IL2CPP/1cdc34fc9c2e.jpg"
       ]
     },
+    "MapEditor": {
+      "changes": [
+        {
+          "text": "The first version. Needs ModdingToolkit 0.10.1 and Map Overlay 0.6.0. Game 1.2.\n\u2022 Make maps in an empty world or on the island: place, move, rotate, scale and duplicate objects, and save them as map files. Playing maps in Tag, Race, Football and Hide and seek needs WobblyScript 1.3.0 and new game packs, which come later.\n\u2022 In an island map, move, rotate, colour, duplicate and delete many of the island's own objects.\n\u2022 Markers and start places show while you edit, and you can click them.\n\u2022 24 moving obstacles and a speed pad from the arcade's Wobble Run. They move as soon as they're put down.\n\u2022 Save as has its own button.\n\u2022 Open and Save as have Browse, for maps anywhere on your PC, and Explore folder shows the maps folder. A read-only map is saved under another name.\n\u2022 Protected in the map's settings: once a protected map is saved, Save asks for another name.\n\u2022 The list of maps and the open map refresh by themselves when files change outside the editor.\n\u2022 The Map Editor doesn't open while a game mode of WobblyScript 1.3.0 or later runs.\n\u2022 Can't be installed beside Build Mode 0.5.0 or older.",
+          "version": "0.1.0"
+        }
+      ],
+      "icon": "MapEditor/icon-c2d5307ba813.png",
+      "screenshots": [
+        "MapEditor/9ce2910c578d.jpg",
+        "MapEditor/e182be912af8.jpg",
+        "MapEditor/e5e92b8faa82.jpg",
+        "MapEditor/491083a5b7d7.jpg",
+        "MapEditor/09ad6092275b.jpg"
+      ]
+    },
+    "MapEditor-IL2CPP": {
+      "changes": [
+        {
+          "text": "The first version. Needs ModdingToolkit 0.10.1 and Map Overlay 0.6.0. Game 1.2.\n\u2022 Make maps in an empty world or on the island: place, move, rotate, scale and duplicate objects, and save them as map files. Playing maps in Tag, Race, Football and Hide and seek needs WobblyScript 1.3.0 and new game packs, which come later.\n\u2022 In an island map, move, rotate, colour, duplicate and delete many of the island's own objects.\n\u2022 Markers and start places show while you edit, and you can click them.\n\u2022 24 moving obstacles and a speed pad from the arcade's Wobble Run. They move as soon as they're put down.\n\u2022 Save as has its own button.\n\u2022 Open and Save as have Browse, for maps anywhere on your PC, and Explore folder shows the maps folder. A read-only map is saved under another name.\n\u2022 Protected in the map's settings: once a protected map is saved, Save asks for another name.\n\u2022 The list of maps and the open map refresh by themselves when files change outside the editor.\n\u2022 The Map Editor doesn't open while a game mode of WobblyScript 1.3.0 or later runs.\n\u2022 Can't be installed beside Build Mode 0.5.0 or older.",
+          "version": "0.1.0"
+        }
+      ],
+      "icon": "MapEditor-IL2CPP/icon-c2d5307ba813.png",
+      "screenshots": [
+        "MapEditor-IL2CPP/9ce2910c578d.jpg",
+        "MapEditor-IL2CPP/e182be912af8.jpg",
+        "MapEditor-IL2CPP/e5e92b8faa82.jpg",
+        "MapEditor-IL2CPP/491083a5b7d7.jpg",
+        "MapEditor-IL2CPP/09ad6092275b.jpg"
+      ]
+    },
     "MapOverlay": {
       "changes": [
+        {
+          "text": "Needs ModdingToolkit 0.10.1. Game 1.2.\n\u2022 Added: 24 moving obstacles and a speed pad from the arcade's Wobble Run, such as hammers, turning discs and beach ball cannons, for Build Mode 0.6.0 and the Map Editor. They move for everybody, vanilla players too. They make no sound. Map Overlay 0.5.0 and older keep them in the map and don't show them.\n\u2022 Fixed: the games' check says when a \"back\" place has no number or two have the same one, which Race can't use.\n\u2022 Changed: a ring marker counts a car or boat when any part of it is on the circle as its middle passes through, so a low car counts on a ring that stands on the ground.\n\u2022 Changed: planes, helicopters, the UFO and balloons count on a ring by their middle, up to 1 m outside the circle.\n\u2022 Changed: box markers can be up to 200 m wide and long. Map Overlay 0.4.0 and 0.5.0 keep a box over 100 m in the map and don't show it.\n\u2022 Added: the Map Editor 0.1.0 can open and save maps anywhere on disk, and sees changes made to them outside it. Read-only files, maps marked protected and a world's own map file aren't saved over.\n\u2022 Added: F2 has a page, Maps. The host goes to the empty world with everybody and back there, and ends a loaded map. Playing maps in Tag, Race, Football and Hide and seek needs WobblyScript 1.3.0 and new game packs, which come later.\n\u2026",
+          "version": "0.6.0"
+        },
         {
           "text": "Needs ModdingToolkit 0.7.2. Game 1.2.\n\u2022 Added: with Build Mode 0.5.0, a marker's look in play can be Column, the game's column of light (green, yellow, red or chequered), or Race ring. Everybody sees them, vanilla players too. Only the marker's own area counts. Put each checkpoint where it can be seen from the one before: at most 150 m away with columns, 100 m with the race ring.\n\u2022 Added: script packs can show a column of light on any marker with area:show, for everybody or for one player, vanilla players too.\n\u2022 A map with them opens in 0.4.0, which shows the host a beam or a ring instead.",
           "version": "0.5.0"
@@ -427,10 +463,6 @@
         {
           "text": "Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 With Build Mode 0.2.0: copy what you point at, and get the last thing you had in your hand again.\n\u2022 With Build Mode 0.2.0: walls, fences, stairs, steps and ramps can be put higher or lower than their place, and still move with their house.\n\u2022 With Build Mode 0.2.0: see what a button is linked to, and link it to other doors and lamps. Undo says \"linked\" and \"unlinked\".\n\u2022 The island's grass no longer sticks through floors you build. Bushes stay.\n\u2022 Which place wins: the first one the view goes through, nothing through a wall. Places out from a house's walls give way to the house's own. Where the same wall stands already, it's red.\n\u2022 Steps and ramps go anywhere, on land too, and have a place at a house's entrance.\n\u2022 The roof that joins with its neighbours is the only \"Roof\"; the old one is called \"One-piece roof\". Saved worlds load as before.\n\u2022 Spawn points are hidden and not solid, except while somebody builds. Beside Build Mode 0.1.0 they stay shown.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 A fine tuned turn of a tenth of a degree is kept.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.\n\u2026",
           "version": "0.2.0"
-        },
-        {
-          "text": "First release. Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 Saves your changes to the island in a file next to the world's save, and applies them again when you load it.\n\u2022 Keeps older copies of that file, and opens the newest good one if the file gets damaged.\n\u2022 Leaves the things missions need alone, unless you turn that protection off.\nUsed by Build Mode, which is where you make the changes.",
-          "version": "0.1.0"
         }
       ],
       "icon": "MapOverlay/icon-b68a41bca8ed.png"
@@ -438,6 +470,10 @@
     "MapOverlay-IL2CPP": {
       "changes": [
         {
+          "text": "Needs ModdingToolkit 0.10.1. Game 1.2.\n\u2022 Added: 24 moving obstacles and a speed pad from the arcade's Wobble Run, such as hammers, turning discs and beach ball cannons, for Build Mode 0.6.0 and the Map Editor. They move for everybody, vanilla players too. They make no sound. Map Overlay 0.5.0 and older keep them in the map and don't show them.\n\u2022 Fixed: the games' check says when a \"back\" place has no number or two have the same one, which Race can't use.\n\u2022 Changed: a ring marker counts a car or boat when any part of it is on the circle as its middle passes through, so a low car counts on a ring that stands on the ground.\n\u2022 Changed: planes, helicopters, the UFO and balloons count on a ring by their middle, up to 1 m outside the circle.\n\u2022 Changed: box markers can be up to 200 m wide and long. Map Overlay 0.4.0 and 0.5.0 keep a box over 100 m in the map and don't show it.\n\u2022 Added: the Map Editor 0.1.0 can open and save maps anywhere on disk, and sees changes made to them outside it. Read-only files, maps marked protected and a world's own map file aren't saved over.\n\u2022 Added: F2 has a page, Maps. The host goes to the empty world with everybody and back there, and ends a loaded map. Playing maps in Tag, Race, Football and Hide and seek needs WobblyScript 1.3.0 and new game packs, which come later.\n\u2026",
+          "version": "0.6.0"
+        },
+        {
           "text": "Needs ModdingToolkit 0.7.2. Game 1.2.\n\u2022 Added: with Build Mode 0.5.0, a marker's look in play can be Column, the game's column of light (green, yellow, red or chequered), or Race ring. Everybody sees them, vanilla players too. Only the marker's own area counts. Put each checkpoint where it can be seen from the one before: at most 150 m away with columns, 100 m with the race ring.\n\u2022 Added: script packs can show a column of light on any marker with area:show, for everybody or for one player, vanilla players too.\n\u2022 A map with them opens in 0.4.0, which shows the host a beam or a ring instead.",
           "version": "0.5.0"
         },
@@ -452,10 +488,6 @@
         {
           "text": "Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 With Build Mode 0.2.0: copy what you point at, and get the last thing you had in your hand again.\n\u2022 With Build Mode 0.2.0: walls, fences, stairs, steps and ramps can be put higher or lower than their place, and still move with their house.\n\u2022 With Build Mode 0.2.0: see what a button is linked to, and link it to other doors and lamps. Undo says \"linked\" and \"unlinked\".\n\u2022 The island's grass no longer sticks through floors you build. Bushes stay.\n\u2022 Which place wins: the first one the view goes through, nothing through a wall. Places out from a house's walls give way to the house's own. Where the same wall stands already, it's red.\n\u2022 Steps and ramps go anywhere, on land too, and have a place at a house's entrance.\n\u2022 The roof that joins with its neighbours is the only \"Roof\"; the old one is called \"One-piece roof\". Saved worlds load as before.\n\u2022 Spawn points are hidden and not solid, except while somebody builds. Beside Build Mode 0.1.0 they stay shown.\n\u2022 You stay put when you stop on ramps, steps and stairs on the way up.\n\u2022 A fine tuned turn of a tenth of a degree is kept.\n\u2022 Walls on an upper floor no longer show under it from the storey below. Houses already built are fixed too.\n\u2026",
           "version": "0.2.0"
-        },
-        {
-          "text": "First release. Needs ModdingToolkit 0.7.0. Game 1.2.\n\u2022 Saves your changes to the island in a file next to the world's save, and applies them again when you load it.\n\u2022 Keeps older copies of that file, and opens the newest good one if the file gets damaged.\n\u2022 Leaves the things missions need alone, unless you turn that protection off.\nUsed by Build Mode, which is where you make the changes.",
-          "version": "0.1.0"
         }
       ],
       "icon": "MapOverlay-IL2CPP/icon-b68a41bca8ed.png"
@@ -463,6 +495,10 @@
     "ModdingToolkit": {
       "changes": [
         {
+          "text": "\u2022 Fixed: the mods menu opens in the empty world (F2, Tab or R3), and messages from mods show there too. Until now neither worked there.\n\u2022 Fixed: pressing Tab or R3 right after arriving in the empty world could open the game's own Sandbox menu and leave you unable to move. That menu no longer comes up there. The host needs this version.",
+          "version": "0.10.1"
+        },
+        {
           "text": "\u2022 Fixed: the dark edge of the ModHud display no longer smears over the letters beside it, and the line below the clock has its edge too.\n\u2022 Bigger in split screen: the ModHud display is easier to read with two to four players on one PC.\n\u2022 Fixed: a friend's PC that stops answering is noticed also while the clock's text keeps changing. When it answers again, the clock comes back.\n\u2022 Fixed: ModHud.Show answers Failed for a player the display can't be drawn for, and a new world gets a fresh try.\n\u2022 Fixed: a typed \\n or \\t in a name stays as typed, in the display and in ModNotify messages. A card goes away when its mod is destroyed.\n\u2022 Bigger colour wheel: AddColorWheel fills the window, with a framed disc, a light bar in the colour's own shades, large Before and Now squares and its own two buttons. Mods get the new look without a change.\n\u2022 New: AddColorWheel takes MenuColorWheelOptions: up to 8 last colours (pad Y or Tab steps through them), a name line and the block's texts.\n\u2022 New: typed text can stay. A text field (MenuInputOptions.KeepOnLeave) or a whole window (ModWindowOptions.KeepTypedText) keeps valid text when the player moves to another field or page, uses another row or closes the window. Esc and B still drop it.\n\u2022 New: ModMenu.Add and ModMenu.AddAction take a shown callback, for a mods menu entry that only shows while it has something to offer.\n\u2026",
           "version": "0.10.0"
         },
@@ -477,16 +513,16 @@
         {
           "text": "\u2022 Fixed: things a mod spawned or put back (ModWorldObjects.Spawn and Respawn) could be missing for players who joined: their game didn't get the position, so a thing was in the wrong place until it moved on the host, and one the mod had fixed in place stayed there. Respawn did this since 0.4.10, Spawn since 0.7.0.\n\u2022 Fixed: ModNotify.Input showed no text box to a player who hadn't had any ModNotify text since the world loaded, while their controls stayed taken until Enter or Esc.\n\u2022 Clearer wording: what bind says about controller buttons, and what the documentation says about the interact key and a ModInteract thing's name.",
           "version": "0.7.2"
-        },
-        {
-          "text": "\u2022 Fixed in the game: a crash when a host's connection to Epic drops: the game released the same lobby update several times (Crossplay and Game Pass). Can be switched off.\n\u2022 Fixed in the game: a friends-only game is friends-only from its first moment. Can be switched off.\n\u2022 The wait before a kick or ban is now counted on the real clock, and the log says so when it took over a second longer.\n\u2022 A command run by nobody no longer shares its cooldown with player 0.\n\u2022 ModdingToolkit.Testing: PrepareOptionOnlyHost, HostEosAlone and OptionOnlyHostRefused; FriendsOnlyLobbies counts the toolkit's own lobbies too.",
-          "version": "0.7.1"
         }
       ]
     },
     "ModdingToolkit-IL2CPP": {
       "changes": [
         {
+          "text": "\u2022 Fixed: the mods menu opens in the empty world (F2, Tab or R3), and messages from mods show there too. Until now neither worked there.\n\u2022 Fixed: pressing Tab or R3 right after arriving in the empty world could open the game's own Sandbox menu and leave you unable to move. That menu no longer comes up there. The host needs this version.",
+          "version": "0.10.1"
+        },
+        {
           "text": "\u2022 Fixed: the dark edge of the ModHud display no longer smears over the letters beside it, and the line below the clock has its edge too.\n\u2022 Bigger in split screen: the ModHud display is easier to read with two to four players on one PC.\n\u2022 Fixed: a friend's PC that stops answering is noticed also while the clock's text keeps changing. When it answers again, the clock comes back.\n\u2022 Fixed: ModHud.Show answers Failed for a player the display can't be drawn for, and a new world gets a fresh try.\n\u2022 Fixed: a typed \\n or \\t in a name stays as typed, in the display and in ModNotify messages. A card goes away when its mod is destroyed.\n\u2022 Bigger colour wheel: AddColorWheel fills the window, with a framed disc, a light bar in the colour's own shades, large Before and Now squares and its own two buttons. Mods get the new look without a change.\n\u2022 New: AddColorWheel takes MenuColorWheelOptions: up to 8 last colours (pad Y or Tab steps through them), a name line and the block's texts.\n\u2022 New: typed text can stay. A text field (MenuInputOptions.KeepOnLeave) or a whole window (ModWindowOptions.KeepTypedText) keeps valid text when the player moves to another field or page, uses another row or closes the window. Esc and B still drop it.\n\u2022 New: ModMenu.Add and ModMenu.AddAction take a shown callback, for a mods menu entry that only shows while it has something to offer.\n\u2026",
           "version": "0.10.0"
         },
@@ -501,10 +537,6 @@
         {
           "text": "\u2022 Fixed: things a mod spawned or put back (ModWorldObjects.Spawn and Respawn) could be missing for players who joined: their game didn't get the position, so a thing was in the wrong place until it moved on the host, and one the mod had fixed in place stayed there. Respawn did this since 0.4.10, Spawn since 0.7.0.\n\u2022 Fixed: ModNotify.Input showed no text box to a player who hadn't had any ModNotify text since the world loaded, while their controls stayed taken until Enter or Esc.\n\u2022 Clearer wording: what bind says about controller buttons, and what the documentation says about the interact key and a ModInteract thing's name.",
           "version": "0.7.2"
-        },
-        {
-          "text": "\u2022 Fixed in the game: a crash when a host's connection to Epic drops: the game released the same lobby update several times (Crossplay and Game Pass). Can be switched off.\n\u2022 Fixed in the game: a friends-only game is friends-only from its first moment. Can be switched off.\n\u2022 The wait before a kick or ban is now counted on the real clock, and the log says so when it took over a second longer.\n\u2022 A command run by nobody no longer shares its cooldown with player 0.\n\u2022 ModdingToolkit.Testing: PrepareOptionOnlyHost, HostEosAlone and OptionOnlyHostRefused; FriendsOnlyLobbies counts the toolkit's own lobbies too.",
-          "version": "0.7.1"
         }
       ]
     },
