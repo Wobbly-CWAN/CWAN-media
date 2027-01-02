@@ -495,6 +495,10 @@
     "ModdingToolkit": {
       "changes": [
         {
+          "text": "\u2022 Fixed: when a friend left while the island was loading, the others could stay on the loading screen.",
+          "version": "0.10.2"
+        },
+        {
           "text": "\u2022 Fixed: the mods menu opens in the empty world (F2, Tab or R3), and messages from mods show there too. Until now neither worked there.\n\u2022 Fixed: pressing Tab or R3 right after arriving in the empty world could open the game's own Sandbox menu and leave you unable to move. That menu no longer comes up there. The host needs this version.",
           "version": "0.10.1"
         },
@@ -509,16 +513,16 @@
         {
           "text": "\u2022 Fixed: a click or key tap shorter than one frame was lost in the fly camera.\n\u2022 New: hints for any key: ModHint(KeyCode, text) shows the game's picture of the key or a square with its name, and can name a pad button.\n\u2022 New: ModAssets.LoadShader and LoadComputeShader load shaders built into a mod's DLL, with a build script in tools/shaders.\n\u2022 Changed: a banner's 200 characters no longer count colour and other text tags (with tags at most 1,000 bytes), and a cut closes the tags it left open.\n\u2022 New: an ExtraWide window's grid can put more pictures on a line (MenuIconGridOptions.MostColumns), and MenuPage.AddSide adds rows that go with a grid: in a panel beside it, or in split screen on a page of their own.\n\u2022 New: ModWindowOptions.FreeBottom leaves a strip free under an ExtraWide window.\n\u2022 Fixed: an ExtraWide window's tabs without icons show their names (only the Q and E beside them did), and its grid opens at its first line with a row or chips pinned over it.\n\u2022 \"modded copy\" is now \"modded instance\" in the log and the docs.\n\u2022 ModPlayer.Teleport with landOnFeet: someone who is lying or knocked out stands up at the new place. New status ModMoveStatus.StillLying.\n\u2022 ModPlayer.TakeMoney: takes the whole amount or nothing, checked by the player's own PC. New status ModMoneyStatus.NotEnough. A player on another PC needs this version there; ModPlayer.CanTakeMoney says whether it can reach them.\n\u2022 Out of a seat with landOnFeet, a player's feet land on the spot instead of beside it.\n\u2026",
           "version": "0.8.0"
-        },
-        {
-          "text": "\u2022 Fixed: things a mod spawned or put back (ModWorldObjects.Spawn and Respawn) could be missing for players who joined: their game didn't get the position, so a thing was in the wrong place until it moved on the host, and one the mod had fixed in place stayed there. Respawn did this since 0.4.10, Spawn since 0.7.0.\n\u2022 Fixed: ModNotify.Input showed no text box to a player who hadn't had any ModNotify text since the world loaded, while their controls stayed taken until Enter or Esc.\n\u2022 Clearer wording: what bind says about controller buttons, and what the documentation says about the interact key and a ModInteract thing's name.",
-          "version": "0.7.2"
         }
       ]
     },
     "ModdingToolkit-IL2CPP": {
       "changes": [
         {
+          "text": "\u2022 Fixed: when a friend left while the island was loading, the others could stay on the loading screen.",
+          "version": "0.10.2"
+        },
+        {
           "text": "\u2022 Fixed: the mods menu opens in the empty world (F2, Tab or R3), and messages from mods show there too. Until now neither worked there.\n\u2022 Fixed: pressing Tab or R3 right after arriving in the empty world could open the game's own Sandbox menu and leave you unable to move. That menu no longer comes up there. The host needs this version.",
           "version": "0.10.1"
         },
@@ -533,10 +537,6 @@
         {
           "text": "\u2022 Fixed: a click or key tap shorter than one frame was lost in the fly camera.\n\u2022 New: hints for any key: ModHint(KeyCode, text) shows the game's picture of the key or a square with its name, and can name a pad button.\n\u2022 New: ModAssets.LoadShader and LoadComputeShader load shaders built into a mod's DLL, with a build script in tools/shaders.\n\u2022 Changed: a banner's 200 characters no longer count colour and other text tags (with tags at most 1,000 bytes), and a cut closes the tags it left open.\n\u2022 New: an ExtraWide window's grid can put more pictures on a line (MenuIconGridOptions.MostColumns), and MenuPage.AddSide adds rows that go with a grid: in a panel beside it, or in split screen on a page of their own.\n\u2022 New: ModWindowOptions.FreeBottom leaves a strip free under an ExtraWide window.\n\u2022 Fixed: an ExtraWide window's tabs without icons show their names (only the Q and E beside them did), and its grid opens at its first line with a row or chips pinned over it.\n\u2022 \"modded copy\" is now \"modded instance\" in the log and the docs.\n\u2022 ModPlayer.Teleport with landOnFeet: someone who is lying or knocked out stands up at the new place. New status ModMoveStatus.StillLying.\n\u2022 ModPlayer.TakeMoney: takes the whole amount or nothing, checked by the player's own PC. New status ModMoneyStatus.NotEnough. A player on another PC needs this version there; ModPlayer.CanTakeMoney says whether it can reach them.\n\u2022 Out of a seat with landOnFeet, a player's feet land on the spot instead of beside it.\n\u2026",
           "version": "0.8.0"
-        },
-        {
-          "text": "\u2022 Fixed: things a mod spawned or put back (ModWorldObjects.Spawn and Respawn) could be missing for players who joined: their game didn't get the position, so a thing was in the wrong place until it moved on the host, and one the mod had fixed in place stayed there. Respawn did this since 0.4.10, Spawn since 0.7.0.\n\u2022 Fixed: ModNotify.Input showed no text box to a player who hadn't had any ModNotify text since the world loaded, while their controls stayed taken until Enter or Esc.\n\u2022 Clearer wording: what bind says about controller buttons, and what the documentation says about the interact key and a ModInteract thing's name.",
-          "version": "0.7.2"
         }
       ]
     },
